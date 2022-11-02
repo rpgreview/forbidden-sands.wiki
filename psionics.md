@@ -1,0 +1,501 @@
+Psionics
+====
+
+There are 12 Psionic Talents, three for each Attribute.
+Your number of wild talents is determined by rolling each attribute; each success provides a level in one of the attribute's psionic talents.
+Like magical disciplines, each Psionic Talent covers numerous psionic powers similar to spells.
+
+Unlike spells, psionic powers never require external ingredients.
+Furthermore, instead of suffering random mishaps, rolling 1s on your die simply inflict some kind of extra cost.
+The cost is usually something internal, such as gaining the Hungry or Sleepy condition, suffering attribute damage, or losing extra Willpower Points.
+The exact effect may be negotiated with the GM.
+
+Note that most powers come with three effects:
+
+* Passive effects which are "always on" without requiring any costs. These are similar to General Talents.
+* Active effects, similar to normal spells. Active powers have a Willpower cost and require a Slow action to activate.
+* Ritual effects, in which you need to spend a Quarter Day meditating upon the power to tap into its deeper manifestations.
+
+Psionic powers can be upgraded in a similar way to gaining spells of higher ranks.
+When gaining a higher level in the Psionic Talent, you can choose to use your powers at a lower Rank (which is safer) or the new Rank (which offers new options or greater efficiency.)
+Unless stated otherwise, using a power at a higher rank always incorporates the benefits available in lower ranks.
+The different types of effects don't stack with each other, eg your Rank 1 ritual doesn't become a passive effect at Rank 2! Only rituals stack with rituals, etc.
+
+With the GM's approval, you may spend XP to improve a power, such as allowing Extremophile to also counter lightning attacks in addition to fire and cold.
+
+You might use powers at a higher Rank than your Psionic Talent level, in a similar way to Chance Casting (p117.) Thus Rank 4 powers are possible, but always cost at least a little something extra, and there are no Rank 4 passive effects. Since this represents the most legendary psionic powers, the effects may be more narrative, and there could be harsher costs involved, depending on what you are trying to achieve. Therefore, the exact powers for Rank 4 are not written down, but instead are open to discussion.
+
+
+The Discipline of Psychometabolism (Strength)
+----
+
+All Psychometabolism powers have a range of Personal.
+
+### Xeranthektics
+
+This power makes it easier to survive without ready access to consumables like food and water.
+
+#### Passive effects
+
+The passive version of this power allows you to automatically survive for longer periods of time without food or water.
+
+* Rank 1: When starving, you only suffer 1 point of damage to Strength per fortnight. When dehydrated, you only take one point of damage to Strength and Agility every two days instead of every day.
+* Rank 2:
+  * Whenever hunger or thirst prevents you from regaining attribute points, you gain one Willpower Point.
+  * Whenever you take any damage from Hunger or Thirst, you gain one Willpower Point.
+* Rank 3: When starving, you only suffer 1 point of damage to Strength per month. When dehydrated, you only take one point of damage to Strength and Agility per week.
+
+#### Active effects
+
+The active version of this power allows you to push the limits of consumables, banking them in your body like a camel's hump and expending them more efficiently.
+
+* Rank 1: Each Power Level allows you to re-roll a consumable dice once, when consuming a ration. Eg, if you're about to consume a water ration, and you use this power at Power Level 3, you could roll your water dice 4 times and take the best result.
+* Rank 2: Each Power Level allows you to "bank" a ration of food or water, similar to a camel's hump. The maximum number of rations that can be banked is equal to your Strength. Each ration consumed still requires rolling the consumption dice like normal. Power Levels may be spent on extra consumable re-rolls, as at Rank 1. The first Power Level spent on a re-roll purchases two re-rolls.
+* Rank 3: The first Power Level allows you to bank two rations of food or water. When you spend Power Levels on consumable re-rolls, each Power Level provides two dice.
+
+#### Ritual effects
+
+The ritual version of this power allows you to prepare for a stint of deprivation, switching your body into a survival mode which will not require any access to consumables for days or possibly even weeks.
+
+* Rank 1: Each Power Level adds a day before you next need to consume a ration. Power Levels may be spent on either food or water, which must be purchased separately to each other.
+* Rank 2: The first Power Level spent on food allows you to go two days without food, and the first Power Level spent on water allows you to go two days without water.
+* Rank 3: The first Power Level spent allows you to go two days without food or water before you need to consume either.
+
+### Extremophile
+
+This power makes it easier to thrive in extreme Heat or Cold.
+
+#### Passive effects
+
+The passive version of this power makes it easier to withstand ordinary extremes of the Athas climate.
+
+* Rank 1:
+  * The penalty for Endurance checks under the midday sun are halved (reduced from -2 to -1) and the bonus for morning and afternoon/evening is doubled (increased from +1 to +2.)
+  * If Cold is ever relevant, you only need to check for its effects half as often as normal.
+  * If you wish, you may roll Meditation whenever an Endurance check is required to resist Heat or Cold.
+* Rank 2:
+  * The penalty for Endurance checks under the midday sun are eliminated. Outside of the midday Quarter (i.e. morning and afternoon/evening), you no longer need to make Endurance checks as a result of damage due to Pushing rolls.
+  * If Cold is ever relevant, you only need to check as quarter as often as normal.
+  * Whenever you take damage from a temperature-based attack (such as fire), you gain one Willpower Point.
+* Rank 3:
+  * If doing work under the midday sun, you only need to make an Endurance check once for the whole Quarter. If you are not working, you can bask under the sun without additional checks required.
+  * Cold is no longer relevant.
+
+#### Active effects
+
+The active version of this power allows you to resist or even absorb extreme temperature attacks, such as fire.
+
+* Rank 1: For a number of turns equal to the Power Level, you may roll Endurance (or Meditation) whenever you are subject to a hot or cold attack. Like armor, each success decreases the damage of the attack. Since this effect only affects your own flesh, it doesn't protect your equipment. Eg if you are wearing armor, you must check the interactions of your armor with the attack before assessing whether your extremophile psionics protect your flesh from whatever damage gets through. This ability also doesn't protect against extreme weather unless there is an attack roll involved.
+* Rank 2: When activating this ability, it lasts for one turn longer than at Rank 1.
+* Rank 3: Whenever the active form of this power reduces heat/fire damage, you may consume the energy instead of dissipating it into the environment; each point of damage reduced acts as a free ration which immediately disappears if you don't consume it. Likewise, whenever the power absorbs cold damage, you may treat each point of cold damage reduced as a water ration. These rations are only available for yourself; they do not externalize as physical rations, so cannot be shared, and so they evaporate into the environment if you aren't able to consume them within one turn. However, the xeranthektics power does allow you to absorb multiple points of damage into your ration bank.
+
+#### Ritual effects
+
+The ritual version of this power activates a close-range energy shield which not only protects your own flesh from extreme temperatures, but also your gear and nearby people or items.
+
+* Rank 1: Unlike the Active effect, which allows your gear to be damaged, the Ritual version of this power allows you to project a bubble of resistance around yourself, for a longer period of time. For one Quarter Day, you are shielded from hot and cold attacks, as though there were an extra layer of armor with a rating equal to the Power Level. As a Fast Action, you can extend this layer of resistance to either your gear or one other person within Arm's Length. You may shield additional items or people, but each extra one halves the "armor" rating. When subject to a relevant attack (i.e. elemental heat or cold), your resistance bubble is checked first before other layers such as armor. Note that your bubble can be worn down in the same way as regular armor. Also note that although the bubble isn't highly visible, it may register to sight or other senses as a vague shimmering around you.
+* Rank 2: When activating this ability, you gain a second Power Level for free along with the first Power Level.
+* Rank 3: The restrictions from Rank 1 are now ameliorated. You can spend Power Levels to increase the duration by a Quarter Day, or to cover an additional person-sized volume.
+
+### Prophylaxis
+
+This power makes it easier to resist toxins and pathogens (poisons and diseases.)
+
+#### Passive effects
+
+What others call toxins and pathogens, for you are just useful chemicals and potential symbionts, waiting to be used by your body. You naturally moderate their worst effects, or can even subvert them to become helpful.
+
+* Rank 1: If you are aware of a toxin or pathogen in your system, you may roll Meditation in addition to Endurance to resist (or enhance) the agent's effects. You may choose between the Meditation and Endurance successes.
+* Rank 2: Whenever you are subject to a poison or disease, you can sublimate its effects into novel entheogenics. The first time you are damaged by a given poison, or the first time you recover from a given disease, gain one Willpower Point for every two Potency or Virulence that you experienced. If you later experience a stronger version of the same ailment, your Willpower gain only makes up the difference. For example, the first time you experience a Potency 3 sleeping poison, you gain one Willpower. If you later experience a sleeping poison but at Potency 4, you would gain another Willpower Point. If you then experience a potency 2 sleeping poison and a potency 2 hallucinogen in turn, you would gain nothing from the sleeping poison (because you already experienced it at higher levels), but you would gain a full WP from the hallucinogen (because you never experienced anything like this before.)
+* Rank 3: You always gain +1 to Endurance or Meditation rolls to resist toxins and pathogens, and if exposure to some toxin or pathogen fails to provide you with a willpower point already, you gain a willpower point anyway.
+
+#### Active effects
+
+Diseases tend to work on a longer time scale, so the active version of Prophylaxis is not highly effective against them. Instead, this version of the power focuses on neutralizing poisons, generally within the context of combat against opponents with poisoned weapons and venomous bites.
+
+* Rank 1: For a number of turns equal to the Power Level, whenever you need to roll to resist a poison, Full Effect is reduced to Limited Effect and Limited Effect is reduced to no effect. You can also work in the other direction if you so wish.
+* Rank 2: This power lasts for one extra turn each time it is activated.
+* Rank 3: While this effect is active, you are completely immune to toxins, and any toxins already in your system are eliminated.
+
+#### Ritual effects
+
+Unlike the active version of Prophylaxis, ritual timescales are suitable for resisting diseases.
+
+* Rank 1: With one Power Level, you gain +1 to rolls vs the Potency and Virulency of poisons and diseases for one Quarter Day. Each extra Power Level either increases the duration of the effect by a Quarter Day, or provides a +1 to resisting either poisons or diseases.
+* Rank 2: Instead of lasting for one Quarter Day by default, the ability lasts for two Quarter Days.
+* Rank 3: Each Power Level that provides a +1 to only one of disease or poison resistance provides a +1 to both instead.
+
+### Regeneration
+
+This power increases your healing rate and helps you resist and recover from the worst effects of critical injuries.
+
+#### Passive effects
+
+The passive version of Regeneration makes your natural healing factor more robust, allowing faster and more effective recovery from injuries, even making it harder for Lethal injuries to kill you.
+
+* Rank 1:
+  * If Broken, you always recover the first attribute point back in the minimum possible time (1 hour,) and rolls to save you from any Lethal damage are at +1.
+  * Whenever you have the option to make a Healing roll on yourself, you may roll Meditation instead.
+* Rank 2:
+  * If you are Broken, you can immediately recover one point to the attribute which was Broken. This ability can only be used once before you need to Sleep or Rest to recover it. You still need to check for Critical Injuries.
+  * Whenever you are Broken, you gain a Willpower Point.
+  * When automatically recovering your first attribute point after being Broken, you can roll your usual (non-damaged) attribute rating. Each success provides an additional point which is recovered immediately.
+  * You age slower than normal.
+* Rank 3:
+  * If you suffer Instant Death, it is downgraded in intensity. It becomes a Lethal wound with a Time Limit of D6 turns and a Healing Time of 3D6 days.
+  * All Permanent injuries heal in 2D6 days. This applies to past injuries, so an amputee who later develops high levels of Regeneration will find their body returning to a pre-injury state.
+  * You no longer age. If you are Adult, you regain a point of Agility unless your Agility already equals its maximum, and if you are Old, you regain points of both Agility and Strength, up to their maxima.
+
+#### Active effects
+
+The active version of Regeneration forces your healing factor to greatly accelerate, forcing wounds to close right before the eyes of amazed (or aghast) onlookers.
+
+* Rank 1:
+  * You can allocate Power Levels to regain points in any damaged attribute.
+  * If you received a Critical Injury within the last Turn, so long as it doesn't stop you from using active powers, you can spend two Power Levels to recover from it in a number of additional turns equal to the Healing Time, instead of days. Additional Power Levels can be spent on top of this, either to work on older wounds, or to shorten the healing, on a one turn per Power Level basis. Critical Injuries may not be healed more quickly than one turn in this way.
+* Rank 2: Every time you activate this power it starts with a second Power Level for no extra cost.
+* Rank 3: Upon activating this effect, it has twice as many Power Levels available as normal.
+
+#### Ritual effects
+
+The ritual version of meditation focuses on recovery from Critical Injuries, moderating their lethality and accelerating their healing. Compared to passive regeneration, this is much faster and more effective, eliminating Critical Injuries in a matter of hours instead of days or weeks. Although it is less fast than the active version of regeneration, it also has fewer constraints: it will work on any Critical Injury, not just a fresh one, and the Willpower costs are more efficient.
+
+* Rank 1: When suffering from a Critical Injury, you may meditate for a Quarter Day to ameliorate the effects. Each Power Level allows you to either double the Lethal Time Limit or halve the Healing Time.
+* Rank 2: By spending a Quarter Day in meditation, you may recover one Critical Injury per Power Level. This can affect old injuries acquired before you gained this power. Note that this effect *replaces* the Rank 1 ritual: you can't use Power Level 1 to both heal one Critical Injury and halve the healing time on another.
+* Rank 3: Every time you use the ritual effect of Rank 2, it starts with a second Power Level for no extra cost.
+
+
+The Discipline of Mineralurgy (Strength)
+----
+
+### Psychoannealing
+
+This power is focused on hardening physical substances, allowing them to inflict or withstand greater damage.
+Unless otherwise specified, the range of all Psychoannealing is Arm's Length.
+
+#### Passive effects
+
+The passive version of Psychoannealing allows you to subconsciously harden your personal items, as well as strengthening the fortifications on friendly strongholds wherever you establish yourself.
+
+* Rank 1:
+  * For every time your gear would be worn down by a Push, you ignore the first point of damage to your gear. Every time your armor would be worn down by penetration, you ignore the first point of decrease to the armor rating. This only applies to gear that you have been wearing for at least one Quarter Day.
+  * You gain a +1 bonus to all Crafting.
+  * After spending a week at a friendly stronghold, it gains +1 Defense Rating so long as you remain on site.
+  * Inspired by the superiority of your equipment, you gain a Willpower Point every time an enemy's gear is damaged in combat with you, so long as your own gear does not receive any damage in the process.
+* Rank 2: Each time your gear is worn down through use, it is worn down half as much as usual. Apply this effect before applying the Rank 1 passive effect.
+  * You gain another +1 bonus to Crafting, for a total of +2.
+  * After spending a day at a friendly stronghold, it gains +1 Defense Rating so long as you remain on site. Since this stacks with Rank 1, the Defense Rating goes up to +2 after a week.
+* Rank 3:
+  * So long as you have been wearing or using an item for at least one Quarter Day, it is never worn down so long as you continue wearing or using it. It could be damaged in other ways, but not from the regular usage for which it was intended, including Pushing attacks.
+  * You gain a third +1 bonus to Crafting.
+  * After spending a Quarter Day at a friendly stronghold, it gains +1 Defense Rating so long as you remain on site. Since this stacks with Ranks 1 and 2, it goes up to +2 Defense Rating after a day and +3 after a week.
+
+#### Active effects
+
+The active version of Psychoannealing allows you to temporarily improve the physical properties of any Gear of your choice.
+
+* Rank 1: When activating this effect, choose an item within Arm's Length. For each Power Level, you can either add +1 attack bonus, +1 damage, +1 armor rating or similarly improve the Gear bonus on any chosen item. The chosen equipment retains that bonus for the duration of this effect, which is four turns by default. You can also spend Power Levels either to increase the range of the effect (eg from Arm's Length to Short range), or increase the duration of the effect by one turn.
+* Rank 2: When activating this effect, you gain an additional Power Level for free.
+* Rank 3: Each Power Level either purchases two +1s instead of one, or increases the range by two steps, or doubles the duration.
+
+#### Ritual effects
+
+Whereas the active version of Psychoannealing is unstable and quickly wears off, the ritual version can create more substantial artifacts.
+
+* Rank 1: After meditating upon an object for a Quarter Day it temporarily becomes an artifact. In particular, if it is a weapon, each Power Level increases it from d6 to d8 to d10 to d12. Other Gear with equipment bonuses may be affected similarly. Power Levels may additionally or alternatively be spent on increasing the duration by a Quarter Day per level. Eg Power Level 2 could increase a d6 to d8 for two Quarter Days.
+* Rank 2: When activating this effect, you gain an additional Power Level for free.
+* Rank 3: The duration is doubled for each Power Level, and if you spend four Power Levels on duration the item becomes an artifact permanently.
+
+
+### Telentropy
+
+This power is focused on manipulating randomness, disorder, structural weaknesses and decay. It could be considered opposite or complementary to Psychoannealing, in that one typically enhances or protects items and the other typically degrades them.
+
+#### Passive effects
+
+The passive version of this power causes random disruptions to enemy equipment and fortifications, and allows you to profit from energies released by acts of destruction.
+
+* Rank 1:
+  * When an enemy's gear is damaged during combat with you, the first point of damage taken by the gear is doubled.
+  * Each time you spend a week in an enemy stronghold (eg if you were taken prisoner), it must roll on the Lacking Upkeep table (p165) even if upkeep has been met. If upkeep has not been met, it rolls twice.
+  * Absorbing the energies of destructive sacrifice, you gain one Willpower Point every time a non-trivial item of yours breaks, such as your armor, a weapon, or gear with an equipment bonus.
+* Rank 2:
+  * Whenever an enemy attacks you, their weapon must be checked for damage even if they didn't push the roll.
+  * After spending a day in an enemy stronghold, its Defenese Rating is reduced by 1 for so long as you remain on site.
+* Rank 3:
+  * When the gear of any enemy within Short Range of you is damaged, it takes twice as much damage (although this does not stack with Rank 1, i.e. no quadrupling the first point of damage).
+  * After spending a Quarter Day in an enemy stronghold, its Defense Rating is reduced by 1 for so long as you remain on site, and it must roll on the Lacking Upkeep table every day. This stacks with Rank 2 but not Rank 1, i.e. its Defense Rating is modified by -2 after a day but it doesn't make additional Lacking Upkeep rolls after a week, for that effect is absorbed into the daily roll.
+
+#### Active effects
+
+The active version of this power allows you to consciously degrade the quality of equipment.
+
+* Rank 1: When activating this effect, choose an item within Arm's Length. For each Power Level, you degrade the quality of the item, such as by reducing its attack bonus, damage or armor rating by one. The item may be repaired in the usual way, but otherwise the damage is permanent. Power Levels may also be spent to increase the range.
+* Rank 2: When activating this effect, you gain an additional Power Level for free.
+* Rank 3: Each Power Level either degrades the item twice or increases the range by two steps, eg from Arm's Length to Medium.
+
+#### Ritual effects
+
+The ritual version of this power is focused on large-scale effects, especially degrading strongholds instead of just single items. Powerful telentrope are walking siege-breakers, able to take up a lookout position miles away and quickly crumble entire fortresses with little effort.
+
+* Rank 1: After you meditate upon a Stronghold at Medium Range or closer for one Quarter Day, it is forced to make a Lacking Upkeep roll, even if upkeep has been met. Each extra roll costs an additional Power Level, cumulatively, i.e. two Lacking Upkeep rolls require a total Power Level of 3, and three Lacking Upkeep rolls require Power Level 6. You can also spend Power Levels to increase the range.
+* Rank 2: Upon activating this effect, the following benefits accrue, in addition to Rank 1:
+  * You gain an additional Power Level for free.
+  * You can spend Power Levels to provide "advantage" on Lacking Upkeep rolls, allowing each selected roll to be made twice, choosing the preferred result. Whether to purchase this advantage needs to be decided while activating the effect, not after any dice have been rolled.
+* Rank 3:
+  * Every Lacking Upkeep roll is made at advantage without needing to allocate extra Power Levels.
+  * The range becomes Distant automatically without any extra Power Levels required.
+
+
+### Psychoplastification
+
+### Molecular Control
+
+
+The Discipline of Transmogrification (Strength)
+----
+
+### Facedancing
+
+### Myostatin Control
+
+### Chitin Growth
+
+### Novel Organ Production
+
+
+The Discipline of Telekinesis (Agility)
+----
+
+### Remote Manipulation
+
+This power is focused on performing fine manipulations at a distance.
+
+#### Passive effects
+
+The passive version of this power is focused on improving or modifying fine motor skills.
+
+* Rank 1:
+  * You gain +1 to all Sleight of Hand and Healing rolls. At the GM's discretion, the bonus could also be applied to Crafting or Performance rolls, so long as they rely on fine motor skills. (Eg playing an instrument or sewing could benefit, but  smithing probably could not.) Marksmanship cannot benefit at this Rank.
+  * Whenever you fail a Sleight of Hand roll, you gain one Willpower Point.
+* Rank 2:
+  * You gain an additional +1 bonus to all relevant skills, which can now include Marksmanship. I.e. Marksmanship now has a total bonus of +1, while Sleight of Hand, Healing and others go up to +2.
+  * As well as affecting your own rolls, you subconsciously interfere with nearby enemies. Enemies within Short range who are using Gear with bonuses (including Weapons) get -1 to the total bonus.
+* Rank 3:
+  * Whenever you use Gear which provides a bonus to a skill (including weapons), the bonus is increased by +1.
+  * When an enemy within Short range takes attribute damage from Pushing, the first point of damage is doubled.
+
+#### Active effects
+
+The active version of this power is focused on using fine motor skills at a distance.
+
+* Rank 1: You can use Sleight of Hand, Healing, and possibly other skills at Short range for one turn, with a number of dice equal to the Power Level, plus your usual skill dice. You can use Power Levels to increase the duration and range.
+* Rank 2: Upon activating this effect, it gains an extra Power Level.
+* Rank 3: Instead of gaining an extra Power Level, each Power Level is doubled.
+
+#### Ritual effects
+
+TBA
+
+
+### Mass Effect
+
+This power is focused on lifting and moving heavy objects, including yourself (no offense.)
+It doesn't allow any fine manipulation, the power is instead focused on Newtonian physics, such as moving a center of mass or rotating around it.
+Compared to the other powers in the Telekinetic discipline, this is the one for truck drivers.
+
+#### Passive effects
+
+The passive version of this power is focused on improving your Move and Might, as you learn to almost but not quite levitate yourself or nearby objects automatically.
+
+* Rank 1:
+  * Whenever you know you are about to make a Move or Might roll, you may spend a Slow action making a Meditation roll first and add its successes as a bonus to the intended roll.
+  * Whenever you are travelling alone or only in the company of others who also have this power, your Hike rate is doubled.
+  * Whenever you suffer damage due to a failed Move or Might roll, you gain one Willpower Point.
+* Rank 2:
+  * Whenever you fall, you reduce the effective height fallen by half. Yes, if you are a halfling, the height is divided by four.
+  * You can make your Meditation roll to augment Move or Might as a Fast action. If you perform the Meditation as a Slow action anyway, the roll you are preparing for automatically gains an additional +1 even if the Meditation fails.
+* Rank 3:
+  * As you fall, you stabilize your rate of descent and lower the terminal velocity. So long as you are aware that you are falling and you are not being forcibly dragged down, your effective falling distance is capped at four meters.
+  * Whenever you get more than one success in a Move roll, you can "save" one of the surplus successes to use as a bonus on another Strength or Agility check. Any such bonuses vanish at the end of your next Turn if they aren't used before then.
+  * Whenever you get one or more successes on a Might roll, you gain an additional success.
+
+#### Active effects
+
+The active version of this power is focused on performing or affecting Might or Move rolls at a distance.
+
+* Rank 1:
+  * You can perform one Might roll, such as to lift or push a heavy object, at Short range, with a number of dice equal to the Power Level.
+  * Alternatively, each Power Level can add a bonus or penalty to one Move roll that someone within Short range (maybe yourself) is about to perform, before the end of your next turn.
+  * Power Levels can be used to increase the range.
+* Rank 2: Upon activating this effect, it gains an additional Power Level.
+* Rank 3: Instead of gaining an additional Power Level, every Power Level is doubled.
+
+#### Ritual effects
+
+The ritual version of this power allows quickly moving large objects over long distances.
+
+* Rank 1: At Power Level 1, you can lift one unimpeded human-sized object within Short range off the ground and impart Movement Rate 1 to it for one Quarter Day. It must remain within range for the duration, or it will gently float to the ground and then the effect will end. Additional Power Levels allow increasing the size (human -> wagon, large animal or half-giant -> house -> stronghold), the Movement Rate, the duration or the range. As part of a Hike, any object flying like this is not affected by rough terrain, and you can move a number of hexes equal to one plus the Movement Rate. The Lead The Way roll must be performed by the psionicist who activated this effect, who may also allocate Power Levels to provide a bonus to their Survival rolls for this purpose. A levitating object can carry gear or passengers, with weight limits constrained by total inventory slots. A passenger's weight is worth a number of inventory slots equal to their Strength. Their own inventory must be added separately. At Power Level 1, the levitating person-sized target has a capacity of 4 inventory slots; at Power Level 2, the cargo capacity is equal to 30; Power Level 3 allows 200; and a floating stronghold could carry 1000.
+* Rank 2: Upon activating this effect, it gains an additional Power Level.
+* Rank 3: Instead of gaining an additional Power Level, every Power Level is doubled.
+
+
+### Tractor/Repulsor fields
+
+Yank objects into your hands and create nova blasts that push enemies away.
+
+### Poltergeist
+
+Create flurries of small objects that confuse and sting enemies.
+
+
+The Discipline of Psychoportation (Agility)
+----
+
+### Displacement
+
+### Doubling
+
+### Temporal distortion
+
+### Dimensional warping
+
+
+The Discipline of Dynakinesis (Agility)
+----
+
+### Telurgy
+
+Redirection of heat, light, sound and electricity.
+Change one form of energy into another, such as converting light into a sonic attack, or converting a shout into a ball of hot plasma.
+Refrigeration, starting fires, shocks and shielding from energy attacks (can't control movement of fire though, that would be telekinesis, to move the gases).
+
+
+### Metavirtualization
+
+Illusions.
+Cloaking.
+Darkness.
+
+
+### Psychometeorology
+
+Control air masses, resulting in wind, temperature changes and precipitation.
+
+
+### TBA?
+
+
+The Discipline of Mentation (Wits)
+----
+
+### Savant
+
+Eidetics and rapid arithmetic.
+
+### Genius
+
+Cheaper acquisition of new skills.
+Gain bonuses to Wits-based skills.
+
+### Dreamer
+
+Lucid dreaming.
+Dream recall.
+"Daydreaming" (enhanced creativity)
+
+### Diamond Mind
+
+Emotional self-control (eg change Pride or resist Fear attacks.)
+Easier acquisition of Willpower Points?
+
+
+The Discipline of Clairsentience (Wits)
+----
+
+Gain additional senses or extend your existing senses beyond normal constraints of space and time.
+
+### Presence
+
+Timekeeping.
+Geolocation.
+Dowsing.
+
+### Transcendence
+
+Remote viewing.
+Prescience.
+Psychometry.
+
+### TBA?
+
+### TBA?
+
+
+The Discipline of Metapsionics (Wits)
+----
+
+### Psionic sense
+
+Detect use of psionics.
+
+### Counterpsionics
+
+Impede the use of psionics.
+
+### Catalyst
+
+Augment the psionics of others.
+
+### Psychotronics
+
+Identify, control and create psionic artifacts.
+
+
+The Discipline of Aurics (Empathy)
+----
+
+Spirit sensing and communication.
+
+### Telempathy
+
+Sense and control the emotions of others; inflame or enthrall crowds and make people more suggestible.
+
+### Social chameleon
+
+Seem to fit in to any company, and erect mental wards that make it seem like you are thinking and feeling the "right" things (eg when scanned by telepathic Templars.)
+Modify your effective reputation, so people either feel like they already know you, or you slide out of their mind even if they would realistically be expected to recognize you.
+Gain bonuses to Empathy-based skills.
+
+### Biosthaesia
+
+Assess current state of health, such as attribute levels and critical injuries.
+
+### Mesmerism?
+
+
+The Discipline of Telepathy (Empathy)
+----
+
+### Scanning
+
+Scan a crowd for particular thoughts or individuals.
+
+### Probing
+
+Uncover personal memories and secret thoughts of a single target.
+
+### Domination
+
+Plant suggestions, control actions and induce illusory sensation.
+
+### Mind blast
+
+Inflict Wits damage, basically a Fear attack.
+
+
+The Discipline of Biokinesis (Empathy)
+----
+
+Similar to psychometabolism, but affects other creatures instead of self.
+Allows causing Agility damage, and inflicting Conditions and Disease.
