@@ -1,3 +1,10 @@
+Kin
+====
+
+Compared to Forbidden Lands, we change the list of possible Kin.
+Even Kin that are given the same name often have different Kin talents, and overall are noticeably tougher.
+
+
 Human
 ----
 
