@@ -5,11 +5,11 @@ We use a modified version of Free League's Forbidden Lands for the rule engine.
 
 Links to other pages in the wiki:
 
-* [Gear](gear.md)
-* [House Rules](house-rules.md)
-* [Kin](kin.md)
-* [Professions](professions.md)
-* [Psionics](psionics.md)
-* [Skills](skills.md)
-* [Survival](survival.md)
-* [Talents](talents.md)
+* [Gear](gear)
+* [House Rules](house-rules)
+* [Kin](kin)
+* [Professions](professions)
+* [Psionics](psionics)
+* [Skills](skills)
+* [Survival](survival)
+* [Talents](talents)
