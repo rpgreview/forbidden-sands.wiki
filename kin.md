@@ -4,17 +4,17 @@ Human
 Young humans receive two additional Attribute points, i.e. 17, and Adult humans receive one additional point, so 15.
 Adult humans receive two additional skill points, i.e. 12, and Old humans receive four additional skill points, so 16.
 
-Key Attribute: Empathy plus one extra
-Typical Professions: All
-Kin Talent: Adaptive
+* Key Attribute: Empathy plus one extra
+* Typical Professions: All
+* Kin Talent: Adaptive
 
 
 Dwarf
 ----
 
-Key Attribute: Strength
-Typical Professions: Fighter
-Kin Talent: True Grit
+* Key Attribute: Strength
+* Typical Professions: Fighter
+* Kin Talent: True Grit
 
 The cost of increasing Strength is halved for the first four points purchased.
 That is, the first two points of Strength only cost one Attribute point, and an additional Attribute point will bring you up to four points of Strength.
@@ -34,8 +34,8 @@ Mül may re-roll the wild psionics check for one Attribute.
 Elf
 ----
 
-Key Attribute: Agility
-Typical Professions: Hunter, Minstrel, Peddler
+* Key Attribute: Agility
+* Typical Professions: Hunter, Minstrel, Peddler
 
 The cost of increasing Agility is halved for the first four points purchased.
 That is, the first two points of Agility only cost one Attribute point, and an additional Attribute point will bring you up to four points of Agility.
@@ -56,8 +56,8 @@ The ability of elves to combine all these activities explains their reputation f
 Half-Elf
 ----
 
-Key Attributes: Agility and Empathy
-Typical Professions: Druid, Minstrel, Rogue
+* Key Attributes: Agility and Empathy
+* Typical Professions: Druid, Minstrel, Rogue
 
 Half-elves gain one extra Attribute point, one extra Skill point and one extra Talent.
 
@@ -72,9 +72,9 @@ When rolling their Pride, half-elves may spend up to three Willpower Points to i
 Halfling
 ----
 
-Key Attributes: Agility and Empathy
-Typical Professions: Druid, Hunter, Minstrel
-Kin Talent: Hard to Catch
+* Key Attributes: Agility and Empathy
+* Typical Professions: Druid, Hunter, Minstrel
+* Kin Talent: Hard to Catch
 
 In addition to increasing the maximum of their Key Attribute (Empathy), halflings also increase their maximum for Agility.
 The cost of increasing Empathy and Agility is halved for the first four points of each.
@@ -87,8 +87,8 @@ When checking Food or Water consumption, halflings decrease their dice on a roll
 Half-Giant
 ----
 
-Key Attribute: Strength
-Typical Professions: Fighter, Crafter
+* Key Attribute: Strength
+* Typical Professions: Fighter, Crafter
 
 Instead of increasing their Key Attribute (Strength) by one, half-giants increase it by three.
 Furthermore, the cost of increasing Strength is halved for the first six points purchased.
@@ -114,9 +114,9 @@ Thri-Kreen
 
 Thri-Kreen are mechanically similar to Wolfkin in Forbidden Lands: they have Agility as a Key Attribute, and their Kin Talent is Hunting Instincts.
 
-Key Attributes: Agility and either Strength or Wits
-Typical Professions: Druid, Hunter, Psionicist
-Kin Talent: Hunting Instincts
+* Key Attributes: Agility and either Strength or Wits
+* Typical Professions: Druid, Hunter, Psionicist
+* Kin Talent: Hunting Instincts
 
 Thri-Kreen are tough and well-adapted to desert survival.
 They have a natural 3 points of armor, including on their head equivalent to a closed helmet.
