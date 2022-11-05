@@ -4,6 +4,16 @@ New Talents
 General Talents
 ----
 
+### Mineralogist
+
+A loose term for someone able to use Crafting on gems, crystals, glass, ceramics and fine stonework, a mineralogist is a combined jeweller, optician, glassblower and potter.
+In a world where metals are rare and few people become Smiths, it is no surprise that Mineralogy is highly developed.
+
+1. You can use the Crafting skill to make mirrors, lenses, jewellery, ceramics and stone sculptures. You can create meditative foci which have a +1 Gear Bonus as described in [psionic gear](gear#Psionic-Gear). You can turn sand into glass or clay into pots and other ceramics if you have access to suitable equipment, such as furnaces and kilns.
+2. Whenever you craft an item with a Gear Bonus, you may make it one point higher than normal, including up to +2 for a meditation focus. This takes twice as long, and your roll is modified by -2.
+3. Whenever you craft an item with a Gear Bonus, you may make it two points higher than normal, including up to +3 for a meditation focus. This takes four times as long, and your roll is modified by -4.
+
+
 ### Resilient (per Attribute)
 
 This is four different Talents, one per Attribute.
