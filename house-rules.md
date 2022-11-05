@@ -43,7 +43,20 @@ We will use Agility + Wits + 2d6 to determine Initiative.
 Magic
 ----
 
-The following ideas are still WIP/TBA.
+### Spell Component Pouches
+
+Rather than tracking individual spell components, a Druid or Sorcerer can carry a Spell Component Pouch.
+This is a consumable item similar to Food, Water and Arrows.
+
+A Druid or Sorcerer is assumed to begin with a D10 Spell Component Pouch instead of their normal choice of Trade Good.
+
+A Druid or Sorcerer may use the Forage action while on a journey to refill a Spell Component Pouch to D12.
+
+One water ration will purchase a unit of spell components.
+
+### TBA
+
+The following ideas are still WIP.
 
 * Whenever a sorcerer faces a magical mishap, they may choose defilement instead.
 * Defilement can also fuel a spell with the equivalent of higher willpower.
