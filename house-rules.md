@@ -82,7 +82,7 @@ Note that although the desert can feel chilly during the midnight Quarter Day, i
 #### Springs & Oases
 
 These are basically self-recharging consumable banks.
-Eg, an oasis might have the equivalent of 20 water "items", and each item gains a level for every 24 hours when it isn't used.
+Eg, an oasis might have the equivalent of 20 water "items", and each item gains a unit for every 24 hours when it isn't used.
 Such an oasis might support about ten people fairly reliably; any more, and the levels will slowly drain out faster than they can be replenished.
 
 
