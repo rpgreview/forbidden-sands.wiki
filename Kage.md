@@ -7,6 +7,7 @@ Kage
 * Profession: Rogue
 * Pride: I am the master of taking people's stuff without them noticing.
 * Dark Secret: I was sent on a job, but my conscience got the better of me.
+* WP: 0
 
 Attributes & Skills
 ----

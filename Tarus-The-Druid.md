@@ -7,6 +7,7 @@ Tarus
 * Profession: Druid
 * Pride: I can sense unnatural phenomena before everyone else.
 * Dark Secret: I feel like I am more intelligent than everyone around me.
+* WP: 4
 
 Attributes & Skills
 ----

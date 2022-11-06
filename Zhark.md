@@ -7,6 +7,7 @@ Zhark
 * Profession: Fighter
 * Pride: I can endure *any* injury.
 * Dark Secret: I secretly enjoy inflicting pain and injury on others.
+* WP: 1
 
 Attributes & Skills
 ----

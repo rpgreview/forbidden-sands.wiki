@@ -7,6 +7,7 @@ Ekoti Bonuu-dai of the Bonuu Clan
 * Profession: Psionicist
 * Pride: I never reveal my emotions.
 * Dark Secret: I lost clan members in a cave-in and I was the only survivor.
+* WP: 1
 
 Attributes & Skills
 ----
