@@ -14,10 +14,10 @@ Attributes & Skills
 +--------------------+--------------------+--------------------+--------------------+
 | Strength:        3 | Agility:         4 | Wits:            5 | Empathy:         4 |
 +--------------------+--------------------+--------------------+--------------------+
-| Might:           0 | Stealth:         2 | Scouting:        0 | Manipulation:    0 |
+| Might:           0 | Stealth:         1 | Scouting:        0 | Manipulation:    0 |
 | Endurance:       0 | Sleight of Hand: 0 | Lore:            0 | Performance:     0 |
 | Melee:           0 | Move:            0 | Survival:        2 | Healing:         3 |
-| Crafting:        0 | Marksmanship:    1 | Insight:         1 | Animal Handling: 2 |
+| Crafting:        1 | Marksmanship:    1 | Insight:         1 | Animal Handling: 2 |
 +--------------------+--------------------+--------------------+--------------------+
 ```
 
