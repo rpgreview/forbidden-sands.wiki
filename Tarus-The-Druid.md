@@ -2,6 +2,7 @@ Tarus
 ====
 
 * Player: Andrew
+* Age: Adult
 * Kin: Half-Elf
 * Profession: Druid
 * Pride: I can sense unnatural phenomena before everyone else.
