@@ -44,7 +44,7 @@ Talents
 
 ### General Talents
 
-* TBA?
+* Fast Shooter
 
 Gear
 ----
