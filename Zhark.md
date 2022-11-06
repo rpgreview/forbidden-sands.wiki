@@ -41,8 +41,13 @@ Talents
 
 ### General Talents
 
-* Fast Footwork 1
 * Axe Fighter 1
+* Cold Blooded 3
+* Fast Footwork 1
+
+### Disadvantages
+
+* Zhark not only was born illiterate, but even amongst illiterate slaves, many were able to teach themselves basic signage by osmosis and a little coaching. Not Zhark. The weird symbols always squirmed, no matter how hard he squinted his eyes and cocked his head. Sometimes he even suspected people might be having a joke at his expense. Conversely, sometimes his masters thought he might be taking the piss out of them, since very other so-called "illiterate" slave could still pick up the meaning of basic signs when required. But not Zhark. He was whipped for his inability, while other slaves simultaneously mocked him and marvelled at his apparent resistance to authority.
 
 Gear
 ----
