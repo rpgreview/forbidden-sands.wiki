@@ -29,19 +29,19 @@ Talents
 
 ### Kin Talent
 
-* Travelling
+* [Travelling](kin#kin-talent-travelling)
 
 ### Career Talents
 
-* Path of Polyvalency 1
+* [Path of Polyvalency 1](professions#path-of-polyvalency)
 
 ### Psionic Talents
 
-* Mineralurgy 1
-* Mentation 1
-* Clairsentience 1
-* Metapsionics 1
-* Telepathy 1
+* [Mineralurgy 1](psionics#the-discipline-of-mineralurgy-strength)
+* [Mentation 1](psionics#the-discipline-of-mentation-strength)
+* [Clairsentience 1](psionics#the-discipline-of-clairsentience-strength)
+* [Metapsionics 1](psionics#the-discipline-of-metapsionics-strength)
+* [Telepathy 1](psionics#the-discipline-of-telepathy-strength)
 
 ### General Talents
 

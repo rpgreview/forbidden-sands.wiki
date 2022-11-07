@@ -36,8 +36,8 @@ Talents
 
 ### Psionic Talents
 
-* Dynakinesis 2
-* Biokinesis 1
+* [Dynakinesis 2](psionics#the-discipline-of-dynakinesis-strength)
+* [Biokinesis 1](psionics#the-discipline-of-biokinesis-strength)
 
 ### General Talents
 

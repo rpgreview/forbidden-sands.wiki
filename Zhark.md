@@ -36,9 +36,9 @@ Talents
 
 ### Psionic Talents
 
-* Psychometabolism 2
-* Mineralurgy 1
-* Clairsentience 1
+* [Psychometabolism 2](psionics#the-discipline-of-psychometabolism-strength)
+* [Mineralurgy 1](psionics#the-discipline-of-mineralurgy-strength)
+* [Clairsentience 1](psionics#the-discipline-of-clairsentience-strength)
 
 ### General Talents
 
