@@ -64,3 +64,19 @@ Gear
 | Rope                                                                              |
 +-----------------------------------------+-----------------------------------------+
 ```
+
+
+XP
+----
+
+* Total: 5
+
+Bonus:
+
+```
+| Might:           0 | Stealth:         1 | Scouting:        1 | Manipulation:    0 |
+| Endurance:       0 | Sleight of Hand: 0 | Lore:            0 | Performance:     0 |
+| Melee:           0 | Move:            0 | Survival:        0 | Healing:         0 |
+| Crafting:        0 | Marksmanship:    0 | Insight:         0 | Animal Handling: 0 |
+|                    |                    | Meditation:      0 |                    |
+```

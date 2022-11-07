@@ -65,3 +65,19 @@ Gear
 | Meditation Focus +1 (Crystal Ball)                                                |
 +-----------------------------------------+-----------------------------------------+
 ```
+
+
+XP
+----
+
+* Total: 5
+
+Bonus:
+
+```
+| Might:           0 | Stealth:         0 | Scouting:        0 | Manipulation:    0 |
+| Endurance:       0 | Sleight of Hand: 0 | Lore:            1 | Performance:     0 |
+| Melee:           0 | Move:            0 | Survival:        0 | Healing:         0 |
+| Crafting:        0 | Marksmanship:    1 | Insight:         0 | Animal Handling: 0 |
+|                    |                    | Meditation:      0 |                    |
+```

@@ -78,3 +78,19 @@ Gear
 | Bone knife                                                                        |
 +-----------------------------------------+-----------------------------------------+
 ```
+
+
+XP
+----
+
+* Total: 6
+
+Bonus:
+
+```
+| Might:           0 | Stealth:         0 | Scouting:        0 | Manipulation:    0 |
+| Endurance:       0 | Sleight of Hand: 0 | Lore:            0 | Performance:     0 |
+| Melee:           0 | Move:            0 | Survival:        1 | Healing:         0 |
+| Crafting:        0 | Marksmanship:    0 | Insight:         1 | Animal Handling: 0 |
+|                    |                    | Meditation:      0 |                    |
+```
