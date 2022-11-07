@@ -36,7 +36,7 @@ Talents
 
 ### Psionic Talents
 
-* Psychometabolism 1
+* Psychometabolism 2
 * Mineralurgy 1
 * Clairsentience 1
 
@@ -85,7 +85,7 @@ Gear
 XP
 ----
 
-* Total: 6
+* Total: 0
 
 Bonus:
 
