@@ -2,7 +2,7 @@ Kage
 ====
 
 * Player: Jacob
-* Age: Adult (65)
+* Age: Adult
 * Kin: Half-Elf
 * Profession: Rogue
 * Pride: I am the master of taking people's stuff without them noticing.
