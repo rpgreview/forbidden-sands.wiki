@@ -391,7 +391,44 @@ The Discipline of Mentation (Wits)
 
 ### Savant
 
-Eidetics and rapid arithmetic.
+This power allows you to perform feats of eidetics and rapid arithmetic.
+
+#### Passive
+
+The passive version of this power improves your general recall and arithmetic abilities, but doesn't unlock the full powers of photographic memory, eidetic scene reconstruction or instant computation.
+
+* Rank 1:
+  * Your character is assumed to have good general recall of their experiences. This is not perfect photographic memory. You can't just skim through a book and automatically memorize it. A typical use is in situations where the GM might require a Wits roll before reminding players about important information; the player can then use the Savant power to gain a +1 bonus.
+  * Skill rolls that can benefit from clear memory or rapid arithmetic, such as Lore and some types of Crafting or Administration, get a +1 bonus. If it's unclear why being a savant would help, the onus is on you to explain.
+* Rank 2:
+  * You automatically remember events from past game sessions, even when a Wits roll might normally be required.
+  * Any other bonuses from Rank 1 are increased to +2.
+  * Whenever you fail a Lore roll, you gain 1 WP.
+* Rank 3: All bonuses gained from previous ranks are now increased to +3.
+
+#### Active
+
+The active version of this power allows rapidly acquiring detailed information with perfect recall, and immediately knowing the answer to mathematical computations.
+
+* Rank 1:
+  * You can allocate Power Levels to memorizing pages of detailed information, such as from a book. Each page requires one Power Level and one Slow Action. You must have a clear and complete view of each page to be able to capture it.
+  * You can allocate Power Levels to quickly calculate the solution to any numerical problem as a Slow Action. This isn't an automatic puzzle-solving ability because most puzzles are not explicitly numerical.
+* Rank 2:
+  * Upon activating this effect, it gains an extra Power Level.
+  * You can now scan pages as a Fast Action per page.
+  * You can allocate Power Levels to gain hints for any puzzle that seems vaguely mathematical.
+* Rank 3:
+  * Upon activating this effect, all Power Levels are doubled.
+  * If you have multiple pages of information arrayed before you, you can acquire all of them at once with a single Fast Action.
+
+#### Ritual
+
+The ritual version of this power is focused on mentally constructing a three-dimensional eidetic memory of any event or location you have experienced in the past, allowing you to gain additional insight from it.
+
+* Rank 1: By spending a Quarter Day reflecting on your past experiences, you can construct a fully-realized eidetic memory of any past event, allowing you another chance to glean information from it. Power Levels can be allocated either to duration of the scene (one round per Power Level) or to the Rank 1 Active effect of memorizing any available pages of detailed information within view in the scene.
+* Rank 2: As Rank 1, but the scene can last for one hour per Power Level spent on duration, and the remaining Power Levels can be allocated to accessing the Rank 2 Active effect within the scene.
+* Rank 3: As Rank 2, but the scene can last for one day per Power Level spent on duration, and the remaining Power Levels can be allocated to accessing the Rank 3 Active effect within the scene. Although the scene lasts for a whole day from your subjective point of view, it doesn't actually require additional time outside of your Quarter Day meditation to explore it.
+
 
 ### Genius
 
