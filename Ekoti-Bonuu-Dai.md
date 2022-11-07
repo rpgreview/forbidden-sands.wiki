@@ -70,14 +70,26 @@ Gear
 XP
 ----
 
-* Total: 5
+* Raw: 5
 
 Bonus:
 
 ```
-| Might:           0 | Stealth:         0 | Scouting:        0 | Manipulation:    0 |
-| Endurance:       0 | Sleight of Hand: 0 | Lore:            1 | Performance:     0 |
-| Melee:           0 | Move:            0 | Survival:        0 | Healing:         0 |
-| Crafting:        0 | Marksmanship:    1 | Insight:         0 | Animal Handling: 0 |
-|                    |                    | Meditation:      0 |                    |
+Might:            0/5
+Endurance:        0/10
+Melee:            0/10
+Crafting:         0/5
+Stealth:          0/10
+Sleight of Hand:  0/5
+Move:             0/10
+Marksmanship:     1/10
+Scouting:         0/10
+Lore:             1/10
+Survival:         0/10
+Insight:          0/5
+Meditation:       0/10
+Manipulation:     0/10
+Performance:      0/5
+Healing:          0/5
+Animal Handling:  0/5
 ```
