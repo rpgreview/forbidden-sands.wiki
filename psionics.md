@@ -432,8 +432,33 @@ The ritual version of this power is focused on mentally constructing a three-dim
 
 ### Genius
 
-Cheaper acquisition of new skills.
-Gain bonuses to Wits-based skills.
+You have a sharp mind capable of rapid learning, lateral thinking, and deduction.
+In your spare time, you are able to devote yourself to deep research that might seem "out of touch" to the short-sighted, but which can yield unexpected advantages later.
+
+#### Passive
+
+The passive version of this power is focused on rapidly gaining ranks in skills classically associated with genius: Crafting, Sleight of Hand, Lore and Performance.
+
+* Rank 1: The first time you Push a Crafting, Sleight of Hand, Lore or Performance roll in a game session, you gain one bonus XP towards the skill, regardless of whether you are successful or take damage from the Push.
+* Rank 2: Once per game session, when you take damage from Pushing a Crafting, Sleight of Hand, Lore, or Performance roll in a session, you may convert any of the WP gained into bonus XP towards that skill.
+* Rank 3: When increasing the level of Crafting, Sleight of Hand, Lore or Performance, the cost becomes the *current* level multipled by 5. You immediately gain level one in each of these skills if you don't have it yet.
+
+#### Active
+
+The active version of this power is focused on temporarily buffing Wits-based skills on short time-scales.
+
+* Rank 1: Power Level one gives you a +1 bonus to the next Wits-based skill you use within one round. Higher Power Levels may be allocated to either increasing the duration by one turn or increasing the bonus by +1.
+* Rank 2: Upon activating this effect, the first Power Level counts for two.
+* Rank 3: Like Rank 2, but the total Power Level is doubled instead of just the first.
+
+#### Ritual
+
+The ritual version of this power is focused on performing blue-skies research which can lead to bonus Artifact Dice, XP and hints about how to solve problems your character is facing.
+
+* Rank 1: You spend a Quarter Day on blue-skies research, thinking deeply about some unsolved abstract problem. At the end of the day, make a Meditation roll with a number of bonus +1 equal to the Power Level. You gain that many D8 Artifact Dice. Each dice can later be used once on any skill roll of your choice, as you recognize an unexpected application of your research to the situation at hand. As soon as you use a die, you gain one bonus XP towards the skill. Alternatively, whenever you feel stuck on some puzzle or issue, you can give up an Artifact Dice to get a hint from the GM about options to consider or how to progress the situation.
+* Rank 2: As Rank 1, but each Artifact Die you obtain is a D10, and you gain two bonus XP instead of one to each chosen skill.
+* Rank 3: As Rank 2, but each Artifact Die you obtain is a D12, and you gain three bonus XP instead of two to each chosen skill.
+
 
 ### Dreamer
 
