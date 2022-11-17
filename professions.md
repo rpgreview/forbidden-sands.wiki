@@ -36,7 +36,7 @@ Psionicist
 ----
 
 * Key Attribute: Wits
-* Skills: Endurance, Lore, Insight, Manipulation, Meditation
+* Skills: Endurance, Scouting, Lore, Insight, Manipulation
 
 ### Path of Polyvalency
 

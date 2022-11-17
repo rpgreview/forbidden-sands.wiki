@@ -14,7 +14,7 @@ Note that most powers come with three effects:
 
 * Passive effects which are "always on" without requiring any costs. These are similar to General Talents.
 * Active effects, similar to normal spells. Active powers have a Willpower cost and require a Slow action to activate.
-* Ritual effects, in which you need to spend a Quarter Day meditating upon the power to tap into its deeper manifestations.
+* Ritual effects, in which you need to spend a Quarter Day delving into a power to tap its deeper manifestations. Many ritual effects have the Meditation talent as a pre-requisite, since they require extended concentration.
 
 Psionic powers can be upgraded in a similar way to gaining spells of higher ranks.
 When gaining a higher level in the Psionic Talent, you can choose to use your powers at a lower Rank (which is safer) or the new Rank (which offers new options or greater efficiency.)
@@ -57,6 +57,8 @@ The active version of this power allows you to push the limits of consumables, b
 
 The ritual version of this power allows you to prepare for a stint of deprivation, switching your body into a survival mode which will not require any access to consumables for days or possibly even weeks.
 
+This effect requires the Meditation talent.
+
 * Rank 1: Each Power Level adds a day before you next need to consume a ration. Power Levels may be spent on either food or water, which must be purchased separately to each other.
 * Rank 2: The first Power Level spent on food allows you to go two days without food, and the first Power Level spent on water allows you to go two days without water.
 * Rank 3: The first Power Level spent allows you to go two days without food or water before you need to consume either.
@@ -72,7 +74,7 @@ The passive version of this power makes it easier to withstand ordinary extremes
 * Rank 1:
   * The penalty for Endurance checks under the midday sun are halved (reduced from -2 to -1) and the bonus for morning and afternoon/evening is doubled (increased from +1 to +2.)
   * If Cold is ever relevant, you only need to check for its effects half as often as normal.
-  * If you wish, you may roll Meditation whenever an Endurance check is required to resist Heat or Cold.
+  * If you have the Meditation talent, you may roll Insight instead of Endurance when attempting to resist Heat or Cold.
 * Rank 2:
   * The penalty for Endurance checks under the midday sun are eliminated. Outside of the midday Quarter (i.e. morning and afternoon/evening), you no longer need to make Endurance checks as a result of damage due to Pushing rolls.
   * If Cold is ever relevant, you only need to check as quarter as often as normal.
@@ -85,7 +87,7 @@ The passive version of this power makes it easier to withstand ordinary extremes
 
 The active version of this power allows you to resist or even absorb extreme temperature attacks, such as fire.
 
-* Rank 1: For a number of turns equal to the Power Level, you may roll Endurance (or Meditation) whenever you are subject to a hot or cold attack. Like armor, each success decreases the damage of the attack. Since this effect only affects your own flesh, it doesn't protect your equipment. Eg if you are wearing armor, you must check the interactions of your armor with the attack before assessing whether your extremophile psionics protect your flesh from whatever damage gets through. This ability also doesn't protect against extreme weather unless there is an attack roll involved.
+* Rank 1: For a number of turns equal to the Power Level, you may roll Endurance whenever you are subject to a hot or cold attack. Like armor, each success decreases the damage of the attack. Since this effect only affects your own flesh, it doesn't protect your equipment. Eg if you are wearing armor, you must check the interactions of your armor with the attack before assessing whether your extremophile psionics protect your flesh from whatever damage gets through. This ability also doesn't protect against extreme weather unless there is an attack roll involved. If you have the Meditation talent, you may roll Insight instead.
 * Rank 2: When activating this ability, it lasts for one turn longer than at Rank 1.
 * Rank 3: Whenever the active form of this power reduces heat/fire damage, you may consume the energy instead of dissipating it into the environment; each point of damage reduced acts as a free ration which immediately disappears if you don't consume it. Likewise, whenever the power absorbs cold damage, you may treat each point of cold damage reduced as a water ration. These rations are only available for yourself; they do not externalize as physical rations, so cannot be shared, and so they evaporate into the environment if you aren't able to consume them within one turn. However, the xeranthektics power does allow you to absorb multiple points of damage into your ration bank.
 
@@ -105,9 +107,17 @@ This power makes it easier to resist toxins and pathogens (poisons and diseases.
 
 What others call toxins and pathogens, for you are just useful chemicals and potential symbionts, waiting to be used by your body. You naturally moderate their worst effects, or can even subvert them to become helpful.
 
-* Rank 1: If you are aware of a toxin or pathogen in your system, you may roll Meditation in addition to Endurance to resist (or enhance) the agent's effects. You may choose between the Meditation and Endurance successes.
-* Rank 2: Whenever you are subject to a poison or disease, you can sublimate its effects into novel entheogenics. The first time you are damaged by a given poison, or the first time you recover from a given disease, gain one Willpower Point for every two Potency or Virulence that you experienced. If you later experience a stronger version of the same ailment, your Willpower gain only makes up the difference. For example, the first time you experience a Potency 3 sleeping poison, you gain one Willpower. If you later experience a sleeping poison but at Potency 4, you would gain another Willpower Point. If you then experience a potency 2 sleeping poison and a potency 2 hallucinogen in turn, you would gain nothing from the sleeping poison (because you already experienced it at higher levels), but you would gain a full WP from the hallucinogen (because you never experienced anything like this before.)
-* Rank 3: You always gain +1 to Endurance or Meditation rolls to resist toxins and pathogens, and if exposure to some toxin or pathogen fails to provide you with a willpower point already, you gain a willpower point anyway.
+* Rank 1:
+  * You get +1 to Endurance checks to resist Poison and Disease (see pp113-114).
+  * Furthermore, if you have the Meditation talent, you may roll Insight in addition to Endurance to resist (or enhance) the agent's effects. You may choose between the Insight and Endurance successes.
+  * Whenever you recover from a Poison or Disease, your system treats future exposures as having 1 Virulence or Potency less. This resistance accumulates so you may eventually become completely immune to a wide variety of Poisons and Diseases.
+* Rank 2:
+  * You get +2 to Endurance checks to resist Poison and Disease.
+  * If you have the Meditation talent, whenever you are subject to a poison or disease, you may attempt to sublimate the agent's effects into novel entheogenics. Whenever you would need to make an Endurance roll, you may also roll Insight with a bonus equal to the agent's Potency or Virulency. Each success reduces the Potency or Virulency by 1, and provides 1 WP. You may make this roll before making the Endurance check.
+  * Whenever you recover from a Poison or Disease, your system treats future exposures as having 2 Virulence or Potency less. This accumulates as at Rank 1.
+* Rank 3:
+  * You get +3 to Endurance checks to resist Poison and Disease.
+  * Whenever you recover from a Poison or Disease, your system treats future exposures as having 3 Virulence or Potency less. This accumulates as at earlier Ranks. Note that Virulence or Potency 3 is the level of a "typical" Poison or Disease, so a single exposure can be enough to make you completely immune to many common ailments.
 
 #### Active effects
 
@@ -120,6 +130,8 @@ Diseases tend to work on a longer time scale, so the active version of Prophylax
 #### Ritual effects
 
 Unlike the active version of Prophylaxis, ritual timescales are suitable for resisting diseases.
+
+This effect requires the Meditation talent.
 
 * Rank 1: With one Power Level, you gain +1 to rolls vs the Potency and Virulency of poisons and diseases for one Quarter Day. Each extra Power Level either increases the duration of the effect by a Quarter Day, or provides a +1 to resisting either poisons or diseases.
 * Rank 2: Instead of lasting for one Quarter Day by default, the ability lasts for two Quarter Days.
@@ -135,7 +147,7 @@ The passive version of Regeneration makes your natural healing factor more robus
 
 * Rank 1:
   * If Broken, you always recover the first attribute point back in the minimum possible time (1 hour,) and rolls to save you from any Lethal damage are at +1.
-  * Whenever you have the option to make a Healing roll on yourself, you may roll Meditation instead.
+  * If you have the Meditation talent, whenever you have the option to make a Healing roll on yourself, you may roll Insight instead.
 * Rank 2:
   * If you are Broken, you can immediately recover one point to the attribute which was Broken. This ability can only be used once before you need to Sleep or Rest to recover it. You still need to check for Critical Injuries.
   * Whenever you are Broken, you gain a Willpower Point.
@@ -158,10 +170,12 @@ The active version of Regeneration forces your healing factor to greatly acceler
 
 #### Ritual effects
 
-The ritual version of meditation focuses on recovery from Critical Injuries, moderating their lethality and accelerating their healing. Compared to passive regeneration, this is much faster and more effective, eliminating Critical Injuries in a matter of hours instead of days or weeks. Although it is less fast than the active version of regeneration, it also has fewer constraints: it will work on any Critical Injury, not just a fresh one, and the Willpower costs are more efficient.
+The ritual version of regeneration focuses on recovery from Critical Injuries, moderating their lethality and accelerating their healing. Compared to passive regeneration, this is much faster and more effective, eliminating Critical Injuries in a matter of hours instead of days or weeks. Although it is less fast than the active version of regeneration, it also has fewer constraints: it will work on any Critical Injury, not just a fresh one, and the Willpower costs are more efficient.
 
-* Rank 1: When suffering from a Critical Injury, you may meditate for a Quarter Day to ameliorate the effects. Each Power Level allows you to either double the Lethal Time Limit or halve the Healing Time.
-* Rank 2: By spending a Quarter Day in meditation, you may recover one Critical Injury per Power Level. This can affect old injuries acquired before you gained this power. Note that this effect *replaces* the Rank 1 ritual: you can't use Power Level 1 to both heal one Critical Injury and halve the healing time on another.
+This effect requires the Meditation talent.
+
+* Rank 1: When suffering from a Critical Injury, you may spend a Quarter Day to ameliorate the effects. Each Power Level allows you to either double the Lethal Time Limit or halve the Healing Time.
+* Rank 2: As Rank 1, but you may allocate Power Levels to completely recover from one Critical Injury each. This can affect old injuries acquired before you gained this power. This effectively replaces Rank 1 since each Power Level allocated can't be used for ameliorating one Critical Injury while fully healing another.
 * Rank 3: Every time you use the ritual effect of Rank 2, it starts with a second Power Level for no extra cost.
 
 
@@ -202,9 +216,9 @@ The active version of Psychoannealing allows you to temporarily improve the phys
 
 Whereas the active version of Psychoannealing is unstable and quickly wears off, the ritual version can create more substantial artifacts.
 
-* Rank 1: After meditating upon an object for a Quarter Day it temporarily becomes an artifact. In particular, if it is a weapon, each Power Level increases it from d6 to d8 to d10 to d12. Other Gear with equipment bonuses may be affected similarly. Power Levels may additionally or alternatively be spent on increasing the duration by a Quarter Day per level. Eg Power Level 2 could increase a d6 to d8 for two Quarter Days.
-* Rank 2: When activating this effect, you gain an additional Power Level for free.
-* Rank 3: The duration is doubled for each Power Level, and if you spend four Power Levels on duration the item becomes an artifact permanently.
+* Rank 1: Upon completion of this ritual, one object within Arm's Length becomes an artifact for one Quarter Day. For Power Level 1, it adds a D8 Artifact Die, D10 for Power Level 2, or D12 for Power Level 3. If you have the Meditation talent, you may also make an Insight roll, and each success adds a Quarter Day to the duration of the effect.
+* Rank 2: When activating this effect, you gain an additional Power Level for free. The duration is now one day by default and increases by one day per success if Meditation is applied.
+* Rank 3: The duration is now one week by default, increases by one week per success on a Meditation roll, and becomes permanent if the Meditation roll netts four or more successes.
 
 
 ### Telentropy
@@ -238,7 +252,9 @@ The active version of this power allows you to consciously degrade the quality o
 
 The ritual version of this power is focused on large-scale effects, especially degrading strongholds instead of just single items. Powerful telentrope are walking siege-breakers, able to take up a lookout position miles away and quickly crumble entire fortresses with little effort.
 
-* Rank 1: After you meditate upon a Stronghold at Medium Range or closer for one Quarter Day, it is forced to make a Lacking Upkeep roll, even if upkeep has been met. Each extra roll costs an additional Power Level, cumulatively, i.e. two Lacking Upkeep rolls require a total Power Level of 3, and three Lacking Upkeep rolls require Power Level 6. You can also spend Power Levels to increase the range.
+This effect requires the Meditation talent.
+
+* Rank 1: After you meditate upon a Stronghold at Medium Range or closer for one Quarter Day, it is forced to make one Lacking Upkeep roll per Power Level, even if upkeep has been met. You can also spend Power Levels to increase the range.
 * Rank 2: Upon activating this effect, the following benefits accrue, in addition to Rank 1:
   * You gain an additional Power Level for free.
   * You can spend Power Levels to provide "advantage" on Lacking Upkeep rolls, allowing each selected roll to be made twice, choosing the preferred result. Whether to purchase this advantage needs to be decided while activating the effect, not after any dice have been rolled.
@@ -309,12 +325,12 @@ Compared to the other powers in the Telekinetic discipline, this is the one for 
 The passive version of this power is focused on improving your Move and Might, as you learn to almost but not quite levitate yourself or nearby objects automatically.
 
 * Rank 1:
-  * Whenever you know you are about to make a Move or Might roll, you may spend a Slow action making a Meditation roll first and add its successes as a bonus to the intended roll.
   * Whenever you are travelling alone or only in the company of others who also have this power, your Hike rate is doubled.
   * Whenever you suffer damage due to a failed Move or Might roll, you gain one Willpower Point.
+  * If you have the Meditation talent, whenever you know you are about to make a Move or Might roll, you may spend a Slow action making an Insight roll first and add its successes as a bonus to the intended roll.
 * Rank 2:
   * Whenever you fall, you reduce the effective height fallen by half. Yes, if you are a halfling, the height is divided by four.
-  * You can make your Meditation roll to augment Move or Might as a Fast action. If you perform the Meditation as a Slow action anyway, the roll you are preparing for automatically gains an additional +1 even if the Meditation fails.
+  * If you have the Meditation talent, you can make your Insight roll to augment Move or Might as a Fast action. If you perform the Meditation as a Slow action anyway, the first success becomes a D8 Artifact Die added to the Move or Might roll.
 * Rank 3:
   * As you fall, you stabilize your rate of descent and lower the terminal velocity. So long as you are aware that you are falling and you are not being forcibly dragged down, your effective falling distance is capped at four meters.
   * Whenever you get more than one success in a Move roll, you can "save" one of the surplus successes to use as a bonus on another Strength or Agility check. Any such bonuses vanish at the end of your next Turn if they aren't used before then.
@@ -335,7 +351,9 @@ The active version of this power is focused on performing or affecting Might or 
 
 The ritual version of this power allows quickly moving large objects over long distances.
 
-* Rank 1: At Power Level 1, you can lift one unimpeded human-sized object within Short range off the ground and impart Movement Rate 1 to it for one Quarter Day. It must remain within range for the duration, or it will gently float to the ground and then the effect will end. Additional Power Levels allow increasing the size (human -> wagon, large animal or half-giant -> house -> stronghold), the Movement Rate, the duration or the range. As part of a Hike, any object flying like this is not affected by rough terrain, and you can move a number of hexes equal to one plus the Movement Rate. The Lead The Way roll must be performed by the psionicist who activated this effect, who may also allocate Power Levels to provide a bonus to their Survival rolls for this purpose. A levitating object can carry gear or passengers, with weight limits constrained by total inventory slots. A passenger's weight is worth a number of inventory slots equal to their Strength. Their own inventory must be added separately. At Power Level 1, the levitating person-sized target has a capacity of 4 inventory slots; at Power Level 2, the cargo capacity is equal to 30; Power Level 3 allows 200; and a floating stronghold could carry 1000.
+This effect requires the Meditation talent.
+
+* Rank 1: At Power Level 1, you can lift one unimpeded human-sized object within Short range off the ground and impart Movement Rate 1 to it for one Quarter Day. It must remain within range for the duration, or it will gently float to the ground and then the effect will end. Additional Power Levels allow increasing the size (human -> wagon, large animal or half-giant -> house -> stronghold), the Movement Rate, the duration or the range. As part of a Hike, any object flying like this is not affected by rough terrain, and you can move a number of hexes per Quarter Day equal to one plus the Movement Rate. Any Lead The Way roll must be performed by whoever activated this effect, who may also allocate Power Levels to provide a bonus to their Survival rolls for this purpose. A levitating object can carry gear or passengers, with weight limits constrained by total inventory slots. A passenger's weight is worth a number of inventory slots equal to their Strength. Their own inventory must be added separately. At Power Level 1, the levitating person-sized target has a capacity of 4 inventory slots; at Power Level 2, the cargo capacity is equal to 30; Power Level 3 allows 200; and a floating stronghold could carry 1000.
 * Rank 2: Upon activating this effect, it gains an additional Power Level.
 * Rank 3: Instead of gaining an additional Power Level, every Power Level is doubled.
 
@@ -382,7 +400,6 @@ Darkness.
 
 Control air masses, resulting in wind, temperature changes and precipitation.
 
-
 ### TBA?
 
 
@@ -425,6 +442,8 @@ The active version of this power allows rapidly acquiring detailed information w
 
 The ritual version of this power is focused on mentally constructing a three-dimensional eidetic memory of any event or location you have experienced in the past, allowing you to gain additional insight from it.
 
+This effect requires the Meditation talent.
+
 * Rank 1: By spending a Quarter Day reflecting on your past experiences, you can construct a fully-realized eidetic memory of any past event, allowing you another chance to glean information from it. Power Levels can be allocated either to duration of the scene (one round per Power Level) or to the Rank 1 Active effect of memorizing any available pages of detailed information within view in the scene.
 * Rank 2: As Rank 1, but the scene can last for one hour per Power Level spent on duration, and the remaining Power Levels can be allocated to accessing the Rank 2 Active effect within the scene.
 * Rank 3: As Rank 2, but the scene can last for one day per Power Level spent on duration, and the remaining Power Levels can be allocated to accessing the Rank 3 Active effect within the scene. Although the scene lasts for a whole day from your subjective point of view, it doesn't actually require additional time outside of your Quarter Day meditation to explore it.
@@ -455,7 +474,9 @@ The active version of this power is focused on temporarily buffing Wits-based sk
 
 The ritual version of this power is focused on performing blue-skies research which can lead to bonus Artifact Dice, XP and hints about how to solve problems your character is facing.
 
-* Rank 1: You spend a Quarter Day on blue-skies research, thinking deeply about some unsolved abstract problem. At the end of the day, make a Meditation roll with a number of bonus +1 equal to the Power Level. You gain that many D8 Artifact Dice. Each dice can later be used once on any skill roll of your choice, as you recognize an unexpected application of your research to the situation at hand. As soon as you use a die, you gain one bonus XP towards the skill. Alternatively, whenever you feel stuck on some puzzle or issue, you can give up an Artifact Dice to get a hint from the GM about options to consider or how to progress the situation.
+This effect requires the Meditation talent.
+
+* Rank 1: You spend a Quarter Day on blue-skies research, thinking deeply about some unsolved abstract problem. At the end of the Quarter Day, make an Insight roll with a number of bonus +1 equal to the Power Level, and another +2 bonus if you had access to a Library (p168). You gain a number of D8 Artifact Dice equal to the number of successes. Each dice can later be used once on any skill roll of your choice, as you recognize an unexpected application of your research to the situation at hand. As soon as you use a die, you gain one bonus XP towards the skill. Alternatively, whenever you feel stuck on some puzzle or issue, you can give up an Artifact Dice to get a hint from the GM about options to consider or how to progress the situation. (Note that these dice never expire until used, unlike the Artifact Dice gained from the passive version of the Dreamer power, which must be used quickly.) Subsequent uses of this effect are penalized by the number of Artifact Dice you have extant, i.e. true eureka moments are more likely if you already saw the applications of your previous research.
 * Rank 2: As Rank 1, but each Artifact Die you obtain is a D10, and you gain two bonus XP instead of one to each chosen skill.
 * Rank 3: As Rank 2, but each Artifact Die you obtain is a D12, and you gain three bonus XP instead of two to each chosen skill.
 

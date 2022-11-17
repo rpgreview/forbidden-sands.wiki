@@ -29,6 +29,14 @@ You can't normally learn Talents from a different Profession to the one you star
 Each level of this Talent unlocks an additional Profession.
 Eg if you start with Fighter and take two levels in this Talent, you could unlock Rogue and Sorcerer, allowing you to later learn any of the Rogue or Sorcerer Talents.
 
+### Meditation
+
+You have learned a suite of breathing exercises, mantras, mudras and asanas, allowing you to harmonize your body and mind to attain awareness, calm and focus.
+
+1. Some psionic powers can optionally benefit from Meditation. If you have this talent, such powers allow you to roll Insight to add to the ordinary effects. Furthermore, many ritual versions of psionic powers have Meditation talent as a pre-requisite, even if they don't explicitly rely on an Insight roll.
+2. You may spend a slow action to take a breath and prepare yourself for mental challenges. Roll Insight; for the rest of the encounter, the number of successes act as armor whenever you take Wits or Empathy damage. If you still take Wits or Empathy damage anyway, gain a Willpower Point (once per encounter).
+3. Every time you roll Insight, you may add a D8 Artifact Die to the roll.
+
 
 The Sorcerer's Talents
 ----
