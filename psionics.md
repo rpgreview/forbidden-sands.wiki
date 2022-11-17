@@ -484,9 +484,7 @@ This effect requires the Meditation talent.
 
 ### Dreamer
 
-Lucid dreaming.
-Dream recall.
-"Daydreaming" (enhanced creativity)
+This power unlocks the creative power of dreams, giving you access to unusual insights and inspiration.
 
 #### Passive
 
@@ -531,10 +529,11 @@ This effect requires the Meditation talent.
 
 ### Diamond Mind
 
-Emotional self-control (eg change Pride or resist Fear attacks.)
-Easier acquisition of Willpower Points?
+This power helps you fortify your mind against attack, gain and use Willpower Points more efficiently, and performing feats of emotional self-control.
 
 #### Passive
+
+The passive version of this power is focused on passively buffing your mental defenses and improving Willpower Point efficiency.
 
 * Rank 1:
   * You always have the equivalent of a point of armor protecting you from Wits and Empathy damage.
@@ -551,12 +550,15 @@ Easier acquisition of Willpower Points?
 
 #### Active
 
+The active version of this power is focused on creating more powerful but short-lived mental defenses.
+
 * Rank 1: You gain an amount of armor to your Wits and Empathy equal to the Power Level. This armor stacks with any gained from other sources and lasts until the end of the encounter.
 * Rank 2: Upon activating this effect, it gains an extra Power Level. The mental armor lasts for a Quarter Day.
 * Rank 3: Like Rank 2, but every Power Level is doubled instead of only the first. The mental armor lasts for a whole day.
 
 #### Ritual
 
+The ritual version of this power is focused on establishing long-term self-control and mental resilience.
 This effect requires the Meditation talent.
 
 * Rank 1:
