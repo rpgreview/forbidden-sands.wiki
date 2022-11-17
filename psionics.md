@@ -409,6 +409,7 @@ The Discipline of Mentation (Wits)
 ### Savant
 
 This power allows you to perform feats of eidetics and rapid arithmetic.
+Compared to the Genius power, it is focused more on computer-like powers of recall and calculation, rather than insight and general-purpose deductive thinking.
 
 #### Passive
 
