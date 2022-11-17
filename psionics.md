@@ -488,6 +488,47 @@ Lucid dreaming.
 Dream recall.
 "Daydreaming" (enhanced creativity)
 
+#### Passive
+
+The passive version of this power provides basic dream recall and lucid dreaming.
+
+* Rank 1:
+  * Every time you Sleep and are not interrupted, you can recall one dream you had before awakening, and it gives you a flash of understanding or inspiration. You gain a bonus +1 die which you can add to any one skill roll within the next one Quarter Day. We'll call this a D6 Inspiration Die. Inspiration Die are similar to Artifact Dice, but start at D6, they can only be used once, and they expire after a while if they are unused.
+  * If you have the Meditation talent, upon awakening you may spend a Slow action to make an Insight roll. Every success allows you to recall additional dream details, giving you additional D6 Inspiration Dice, on top of the automatic one.
+* Rank 2:
+  * As Rank 1, but you automatically get two D6 Inspiration Dice. These can be applied to the same roll, i.e. you can treat it as a single +2 if you want. They last for 2 Quarter Days before going stale and expiring if you haven't used them yet.
+  * You also begin to gain some control over your dreams. If you can describe a weird and highly symbolic dream or terrifying nightmare to your companions upon awakening after Sleep, you gain 1 WP, not more often than once every 24 hours.
+* Rank 3:
+  * As Rank 2, but you have enough recall to automatically gain three D6 Inspiration Dice. The bonus dice last for 3 Quarter Days.
+  * You gain significant control over your dreams. If you have the Meditation talent, once per Sleep you can make an Insight roll to dream about emulating any talent. If you get any successes, the cost of improving the chosen talent is reduced by 1 XP. This never reduces a talent's cost below 1 XP.
+
+#### Active
+
+The active version of this power allows you to get more from the Inspiration Dice obtained from the Dreamer passive effect, and also allows you to blur the lines between dreaming and reality.
+
+* Rank 1:
+  * You may allocate Power Levels to increase Inspiration Dice, eg 2 Power Levels could increase a single D6 to a D10, or two D6 Inspiration Dice to two D8 dice. You don't have to do this as soon as you awaken, it can wait until any time before the dice expire.
+  * You can also allocate Power Levels to *consume* Inspiration Dice to produce surreal narrative effects, beyond what would normally be possible with such a die (and possibly beyond what is even covered by any rules.) Generally, the more powerful the Inspiration Dice consumed, the more beneficial the result. Each die consumed requires a Power Level. If you have the Meditation talent, you may spend a Slow action to make an Insight roll before activating this power, to glean from the GM an idea of the likely outcome. You may also commit additional Power Levels to assert more narrative control over the outcome. Perhaps with enough Power Levels, you could even become the GM?
+* Rank 2:
+  * Upon activating this effect, it gains an extra Power Level.
+  * When consuming an Inspiration Die, it doesn't merely produce an unpredictable and surreal narrative effect, but can instead provide a concrete manifestation of a desired object. The value is governed by the type of die: D6 gives Common, D8 is Uncommon and D10 Rare. Treat metal objects as being one level more valuable, so a longsword is Rare (requiring D10), and the D12 is to conjure items like a two-handed sword or plate armor. The size is only Tiny by default, but you can allocate additional Power Levels to increase the size through Light, Regular and Heavy. Thus to summon a steel two-handed sword will require not only a D12 but also Power Level 4. Note that you can't change your own subconscious intuitions about physics, so you can't summon a wooden club which has all the stats of a two-handed sword in the hopes that this will help avoid notice. If you summon something with the stats of a two-handed sword, it is going to look like a two-handed sword, which *will* attract notice.
+* Rank 3:
+  * Instead of only providing one extra Power Level as at Rank 2, every Power Level is doubled for this effect.
+  * If you conjure an object as per the Rank 2 effect, you can use a Power Level to consume an additional D12 Inspiration Die. If you do so, the conjured object is an Mighty artifact (as per p50), i.e. provides a permanent D8 Artifact Die on top of its usual Gear bonus. Each D12 Inspiration Die consumed in this way improves the permanent artifact level.
+
+#### Ritual
+
+The ritual version of this power allows you to enter a dreamlike state while still awake, rather than needing to wait until you Sleep. This allows you to combine the best of both worlds, the raw creativity of dreams and the narrative direction of consciousness.
+
+This effect requires the Meditation talent.
+
+* Rank 1:
+  * Although you don't get the full benefits of Sleep, this effect counts as a Quarter Day of Rest.
+  * At the end of the Quarter Day, make an Insight roll with a bonus equal to the Power Level. Successes either provide D8 Inspiration Dice (as per the Passive version of this power) or can be used to ask the GM for more direct insight or hint into some issue or situation which has been puzzling or bothering you. The GM may answer in a vague way, answers couched in symbolism.
+* Rank 2: As Rank 1, but any Inspiration Dice you gain are D10s, and the effect counts as a Quarter Day of Sleep. Questions asked of the GM may still be answered with symbolism, but the GM shall provide additional hints or options for interpretation.
+* Rank 3: As Rank 2, but any Inspiration Dice gained start as D12s. Successes used to purchase information from the GM shall be answered clearly, so long as you could normally gain access to the information or it falls within your experience.
+
+
 ### Diamond Mind
 
 Emotional self-control (eg change Pride or resist Fear attacks.)
