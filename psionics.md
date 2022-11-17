@@ -534,6 +534,38 @@ This effect requires the Meditation talent.
 Emotional self-control (eg change Pride or resist Fear attacks.)
 Easier acquisition of Willpower Points?
 
+#### Passive
+
+* Rank 1:
+  * You always have the equivalent of a point of armor protecting you from Wits and Empathy damage.
+  * If you have the Meditation talent and use it to add Wits and Empathy armor for an encounter, add a D8 Artifact Die to the Insight roll.
+  * If you have the Meditation talent, you can recover WP more easily whenever you are running low: whenever you gain one or more WP, you may make an Insight roll, with a difficulty equal to your current WP (before gaining the new WP.) The number of successes provides additional WP.
+* Rank 2:
+  * You always have the equivalent of 2 points of armor protecting your Wits and Empathy.
+  * If you have the Meditation talent and use it to add Wits and Empathy armor for an encounter, add a D10 Artifact Die to the Insight roll.
+  * Whenever your Wits or Empathy is Broken, you gain 1 WP.
+* Rank 3:
+  * You always have the equivalent of 3 points of armor protecting your Wits and Empathy.
+  * If you have the Meditation talent and use it to add Wits and Empathy armor for an encounter, add a D12 Artifact Die to the Insight roll.
+  * Whenever you spend WP, you may roll a number of D6s equal to the WP spent. Each "success" (6) on these dice means the WP is not expended even though you get the benefit of it.
+
+#### Active
+
+* Rank 1: You gain an amount of armor to your Wits and Empathy equal to the Power Level. This armor stacks with any gained from other sources and lasts until the end of the encounter.
+* Rank 2: Upon activating this effect, it gains an extra Power Level. The mental armor lasts for a Quarter Day.
+* Rank 3: Like Rank 2, but every Power Level is doubled instead of only the first. The mental armor lasts for a whole day.
+
+#### Ritual
+
+This effect requires the Meditation talent.
+
+* Rank 1:
+  * You may allocate a Power Level to either changing your Pride or adding a new Pride if you don't currently have one.
+  * You may allocate Power Levels to adding Wits and Empathy armor, as per the active effect, but they last for a whole Day.
+  * You may allocate two or more Power Levels to add temporary Wits or Empathy points. Every two Power Levels provides a temporary point to either attribute. When either attribute is damaged, the damage comes off any temporary points first. The points last until you next Sleep.
+* Rank 2: As Rank 1, but upon activating this effect it gains an additional Power Level.
+* Rank 3: As Rank 2, but every Power Level is doubled instead of only the first, and you only need to Sleep every second day.
+
 
 The Discipline of Clairsentience (Wits)
 ----
