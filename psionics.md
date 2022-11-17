@@ -235,7 +235,7 @@ The passive version of this power causes random disruptions to enemy equipment a
   * Absorbing the energies of destructive sacrifice, you gain one Willpower Point every time a non-trivial item of yours breaks, such as your armor, a weapon, or gear with an equipment bonus.
 * Rank 2:
   * Whenever an enemy attacks you, their weapon must be checked for damage even if they didn't push the roll.
-  * After spending a day in an enemy stronghold, its Defenese Rating is reduced by 1 for so long as you remain on site.
+  * After spending a day in an enemy stronghold, its Defense Rating is reduced by 1 for so long as you remain on site.
 * Rank 3:
   * When the gear of any enemy within Short Range of you is damaged, it takes twice as much damage (although this does not stack with Rank 1, i.e. no quadrupling the first point of damage).
   * After spending a Quarter Day in an enemy stronghold, its Defense Rating is reduced by 1 for so long as you remain on site, and it must roll on the Lacking Upkeep table every day. This stacks with Rank 2 but not Rank 1, i.e. its Defense Rating is modified by -2 after a day but it doesn't make additional Lacking Upkeep rolls after a week, for that effect is absorbed into the daily roll.
@@ -250,7 +250,7 @@ The active version of this power allows you to consciously degrade the quality o
 
 #### Ritual effects
 
-The ritual version of this power is focused on large-scale effects, especially degrading strongholds instead of just single items. Powerful telentrope are walking siege-breakers, able to take up a lookout position miles away and quickly crumble entire fortresses with little effort.
+The ritual version of this power is focused on large-scale effects, especially degrading strongholds instead of just single items. Powerful telentropes are walking siege-breakers, able to take up a lookout position miles away and quickly crumble entire fortresses with little effort.
 
 This effect requires the Meditation talent.
 
