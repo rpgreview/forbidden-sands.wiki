@@ -574,21 +574,143 @@ The Discipline of Clairsentience (Wits)
 
 Gain additional senses or extend your existing senses beyond normal constraints of space and time.
 
-### Presence
+### Infraception
 
-Timekeeping.
-Geolocation.
-Dowsing.
+Your mind directly tunes into deeper layers of reality that undergird the possibly illusory world of everyday perception. Although to others it seems to provide such abilities as "dark vision", it is not really related to conventional senses; a closer analogy is Neo's gnostic vision of the machine code in The Matrix.
+
+#### Passive
+
+* Rank 1:
+  * You gain a +1 bonus to all Scouting rolls and to any Move roll you need to make while running in Darkness (p113).
+  * If you have the Meditation talent, whenever you are asked for a Scouting roll, you can also roll Insight. You can choose the preferred result from Scouting or Insight.
+* Rank 2:
+  * As Rank 1, but the bonus rolls to Scouting and Move are at +2.
+  * While Leading the Way, if it is dark, any bonus successes from your roll can give +1 to everyone in the party who needs to roll Scouting to avoid falling.
+  * Whenever you fail a Scouting check, you gain 1 WP.
+* Rank 3:
+  * You gain a +3 bonus to all Scouting rolls.
+  * While you are Leading the Way in the dark, if you succeed at your Survival roll, people travelling with you do not need to make Scouting rolls to avoid falling.
+  * You no longer need to make Move checks when running in Darkness.
+
+#### Active
+
+Simulate extending the ordinary senses, or act as though you still had some perception even when it would normally be completely deprived.
+
+* Rank 1:
+  * Power Levels may be allocated to either giving +1 bonuses to all Scout rolls for the rest of the Turn (about 15 minutes), or to reducing penalties due to impaired senses, such as if it is dark or you have been blinded or deafened.
+  * Successes from any Scout roll made during this time can be used to find all traps and secret doors within Short range.
+* Rank 2: As Rank 1, but upon activating this effect, it gains an additional Power Level.
+* Rank 3: As Rank 2, but rather than doubling the first Power Level, all Power Levels are doubled.
+
+#### Ritual
+
+You immerse your mind into the layers below everyday reality, encountering cosmic intelligences beyond comprehension and maybe returning with insights or boons impossible by other means.
+
+This effect requires the Meditation talent.
+
+* Rank 1: After spending a Quarter Day meditating upon the hidden world, you can contact a lesser "genius loci", an intelligence entangled with the local geography and architecture. You can make a Manipulation roll with a bonus equal to the Power Level to request something from this spirit. The spirit can only perceive and affect whatever is within Short range. For purposes of opposing your Manipulation, the Insight dice pool of a typical genius loci is 6. They get bonus dice according to how dramatic your request is. Asking for vague information (such as "roughly how many people live in this area?") or unremarkable physical changes ("create a mild, short-lived gust of wind" or "cause some confusion amongst the guards") won't give the spirit any bonuses. Whereas, asking for significant dramatic effects like "immediately unlock and open every door within your domain" or "open the earth to swallow this building and everyone in it" will likely provoke serious pushback from the genius loci.
+* Rank 2: You contact a greater genius loci, whose domain is everything within Long range. If the spirit's Insight successes outnumber your Manipulation successes, take that much damage to your Wits, not so much because the spirit attacks you, but because you have been subjected to the scrutiny of a great inhuman intelligence which saw right through you and dismissed you like an ant.
+* Rank 3: You gain knowledge and conversation of an intelligence so vast that it might be called a god, except Athas has no gods, and this entity is utterly impersonal, as cold and remote as the sun is close and hot. There are things it might "want", but worship isn't one of them. You may supplicate it for more or less anything. If the "god" gets more successes on its Insight roll than your Meditation successes, you take twice that much damage to both Wits and Empathy.
 
 ### Transcendence
 
-Remote viewing.
-Prescience.
-Psychometry.
+#### Passive
 
-### TBA?
+You can sense the layout of objects in space around you.
 
-### TBA?
+* Rank 1:
+  * When you make a Scouting roll, successes beyond the first can reveal hidden objects or concealed spaces within Near range. It can't reveal fine details or color, only the shape, so although you could detect a humanoid figure on the other side of the wall, you wouldn't automatically know if it's a statue or a living person unless it moved.
+  * If you have the Meditation talent, after making a successful Scouting roll, you can spend a Slow action to make an Insight roll. Each success reveals one additional property about a chosen object, which might be hidden. Typical properties could be "it is alive" or "it is a complicated mechanism" or "it is a magical artifact."
+* Rank 2: As Rank 1, but your spatial sense extends to Short range.
+* Rank 3: As Rank 2, but your spatial sense extends to Long range.
+
+#### Active
+
+You can extend your senses to peer around corners and eavesdrop on conversations.
+
+* Rank 1: At Power Level 1, you can extend one sense to anywhere in Near range until the end of the next round. Each additional Power Level allows either adding another sense, increasing the range, or increasing the duration by a round.
+* Rank 2: As Rank 1, but upon activating this effect it gains an extra Power Level.
+* Rank 3: As Rank 2, but instead of only doubling the first Power Level, every Power Level is doubled.
+
+#### Ritual
+
+You can construct a mental body that allows you to project your senses over vast distances.
+
+This effect requires the Meditation talent.
+
+* Rank 1: Meditating upon your senses and the space around you, make an Insight roll. If you are successful, you project your senses into a subtle body that can fly at great speeds and move through most barriers. It can move 1 hex per hour per Power Level, eg Power Level 3 could allow it to travel through 18 hexes in a Quarter Day. It lasts for a number of Quarter Days equal to the successes on the Insight roll. It can be sensed and interacted with using some types of psionic powers; any damage shortens its lifespan but doesn't otherwise affect you. You can end the effect whenever you want; your normal senses are immediately restored and the construct simply dissipates.
+* Rank 2: As Rank 1, but upon activating this effect it gains an additional Power Level.
+* Rank 3: As Rank 2, but instead of only doubling the first Power Level, every Power Level is doubled.
+
+
+### Presence
+
+#### Passive
+
+The passive version of this power provides accurate timekeeping and navigation.
+
+* Rank 1:
+  * When you want to know exactly where you are, what direction you are facing, or what the time is, you can make a Survival role; each success answers one of those questions. If a question was not answered, you need to either wait a Quarter Day or move 1 hex before you can ask it again, in order to recalibrate the sense.
+  * If you have the Meditation talent, when you are Leading the Way on a journey, you can make an Insight role. The successes provide a bonus to your Survival role for Leading the Way.
+* Rank 2: Whenever you are Leading the Way and fail your Survival role, you gain 1 WP.
+* Rank 3:
+  * When Leading the Way, you get +2 to your Survival role, in addition to any bonuses from Insight if you have the Meditation talent.
+  * You no longer need to roll to know the current time and location; unless specific and drastic measures have been taken to confuse you, you always know your location, bearing and the time of day to within a minute.
+  * You never appear in the visions of those who use the Prescience power to peer into the future.
+
+#### Active
+
+The active version of this power allows you to "read minutiae", sharpening your senses to pick up subtle cues that might otherwise be missed; you can then use those cues to enhance your Manipulation attempts.
+
+* Rank 1:
+  * Each Power Level gives you a +1 bonus to all Insight rolls that you make for one Turn (15 minutes). This includes Insight rolls made as part of exercising the Meditation talent.
+  * For the duration of this effect, after you successfully perform an Insight roll on someone, the number of successes provides a bonus to all Manipulation rolls against that person.
+* Rank 2: As Rank 1, and upon activating this effect it gains an additional Power Level.
+* Rank 3: As Rank 2, but instead of only doubling the first Power Level, every Power Level is doubled.
+
+#### Ritual
+
+The ritual version of this power anchors you in the here-and-now, making you seem more real and powerful to others, and making it harder for other psionicists to manipulate spacetime in your vicinity.
+
+This effect requires the Meditation talent.
+
+* Rank 1: After focusing on your senses and immediate environment for a Quarter Day, make an Insight roll with a bonus equal to the Power Level. Each success increases the duration of the following effects by one Quarter Day:
+  * Gain a D8 Artifact Die on all Manipulation, Performance and Animal Handling rolls.
+  * Whenever someone spies on you, the GM must roll your Insight to see if you detect the intrusion. If the spying is psionic in nature, your Insight roll gets a +1 per Power Level of the opposing effect. If you detect such psionic spying, you may spend a Willpower Point to make yourself undetectable to the intruder.
+  * Whenever someone in Near range attempts to use the Psychoportation power, if you are aware of it, you can choose to spend a Willpower Point as a fast action to cancel their effect.
+* Rank 2: As Rank 1, and upon activating this effect it gains an additional Power Level.
+* Rank 3: As Rank 2, but instead of only doubling the first Power Level, you double all of them.
+
+
+### Prescience
+
+#### Passive
+
+The passive version of this power improves your initiative and makes you less likely to be surprised.
+
+* Rank 1: You gain +1D6 to your Initiative rolls and +1 to Scout rolls for detecting ambushes or traps.
+* Rank 2: You gain +2D6 to your Initiative rolls and +2 to Scout rolls for detecting ambushes or traps.
+* Rank 3: You gain +3D6 to your Initiative rolls and +3 to Scout rolls for detecting ambushes or traps.
+
+#### Active
+
+The active version of this power reveals the most likely events to happen in the next few seconds, allowing you to anticipate enemy moves in combat and improving your own outcomes.
+
+* Rank 1:
+  * For the rest of the combat or one Turn, whichever is sooner, you gain +1 per Power Level to all of the following actions: Slash, Stab, Punch/Kick/Bite, Grapple, Dodge, Parry, Shove, Disarm, Feint, Shoot, and Manipulation (in Social Conflict.)
+  * If you are Broken at any point in the conflict, this effect ends, but the upside is you do not need to roll for a Critical Injury when this happens.
+* Rank 2: As Rank 1, and upon activating this effect it gains an additional Power Level.
+* Rank 3: As Rank 2, but instead of only doubling the first Power Level, you double all of them.
+
+#### Ritual
+
+The ritual version of this power provides you with visions of the future, possibly days, weeks, months or years in advance. Use caution, for the wise recognize you are most likely to see what you fear the most, and once it is seen, that future is locked in forever. Some suspect that a reason Athas is in such a sorry state today is that the sorcerer-kings used this very power and established a self-fulfilling prophecy of tyranny and environment devastation that will eventually kill the world.
+
+This effect requires the Meditation talent.
+
+* Rank 1: You spend a Quarter Day in a trance, watching what images and scenes well up from your unconscious. Make an Insight roll with a bonus equal to the Power Level. If successful, at least one of the scenarios strikes you as a likely future event. The more successes you get, the clearer the vision and the more likely it foretells something useful or important to you. The GM can't be expected to have arbitrary future events prepared, but shall try to indicate plans for a future scenario or an important NPC.
+* Rank 2: As Rank 1, and upon activating this effect it gains an additional Power Level.
+* Rank 3: As Rank 2, but instead of only doubling the first Power Level, you double all of them.
 
 
 The Discipline of Metapsionics (Wits)
