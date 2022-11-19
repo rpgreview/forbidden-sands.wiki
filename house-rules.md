@@ -89,6 +89,16 @@ If you fail any additional Endurance checks before drinking water, they will inf
 Note that although the desert can feel chilly during the midnight Quarter Day, it usually isn't quite frozen enough for the Cold effects in Forbidden Lands to be relevant.
 
 
+#### Journeying in the dark
+
+Athas has two moons, and the Crimson Sun adds light to the eastern and western skies even while it is below the horizon.
+As such, the Darkness rules on p147 are a little "softer" on Athas.
+
+* The rules-as-written only apply during the midnight Quarter Day.
+* During the morning and evening Quarter Days, before dawn and after sunset, the pathfinder penalty is only -1, and everyone gets +1 to their Scouting rolls to avoid tripping.
+* If the pathfinder gets more than one success, the extra successes provide a bonus to everyone's Scout rolls to avoid tripping.
+
+
 #### Springs & Oases
 
 These are basically self-recharging consumable banks.
