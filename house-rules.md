@@ -91,8 +91,7 @@ Note that although the desert can feel chilly during the midnight Quarter Day, i
 
 #### Journeying in the dark
 
-Athas has two moons, and the Crimson Sun adds light to the eastern and western skies even while it is below the horizon.
-As such, the Darkness rules on p147 are a little "softer" on Athas.
+The Darkness rules (p147) are a little "softer" on Athas.
 
 * The rules-as-written only apply during the midnight Quarter Day.
 * During the morning and evening Quarter Days, before dawn and after sunset, the pathfinder penalty is only -1, and everyone gets +1 to their Scouting rolls to avoid tripping.
