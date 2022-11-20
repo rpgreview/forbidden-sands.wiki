@@ -59,6 +59,8 @@ Talents
 Gear
 ----
 
+* Phandaal amulet, part 1 of a set. Emulates the following skills: Crafting 2, Insight 2, Manipulation 2, Lore 4.
+
 ```
 +-----------------------------------------+-----------------------------------------+
 | Food Rations (D12)                                                                |
