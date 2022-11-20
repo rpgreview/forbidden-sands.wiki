@@ -45,6 +45,7 @@ Talents
 ### General Talents
 
 * Fast Shooter
+* Meditation
 
 Gear
 ----
@@ -69,7 +70,7 @@ Gear
 XP
 ----
 
-* Raw: 5
+* Raw: 2
 
 Bonus:
 
