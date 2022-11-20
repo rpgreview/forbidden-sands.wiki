@@ -76,7 +76,7 @@ The passive version of this power makes it easier to withstand ordinary extremes
   * If Cold is ever relevant, you only need to check for its effects half as often as normal.
   * If you have the Meditation talent, you may roll Insight instead of Endurance when attempting to resist Heat or Cold.
 * Rank 2:
-  * The penalty for Endurance checks under the midday sun are eliminated. Outside of the midday Quarter (i.e. morning and afternoon/evening), you no longer need to make Endurance checks as a result of damage due to Pushing rolls.
+  * The penalty for Endurance checks under the midday sun are eliminated. Outside of the midday Quarter (i.e. morning and afternoon/evening), you no longer need to make Endurance checks.
   * If Cold is ever relevant, you only need to check as quarter as often as normal.
   * Whenever you take damage from a temperature-based attack (such as fire), you gain one Willpower Point.
 * Rank 3:
