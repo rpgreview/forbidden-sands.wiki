@@ -7,7 +7,7 @@ Zhark
 * Profession: Fighter
 * Pride: I can endure *any* injury.
 * Dark Secret: I secretly enjoy inflicting pain and injury on others.
-* WP: 2
+* WP: 0
 
 Attributes & Skills
 ----
@@ -57,11 +57,11 @@ Gear
 
 ```
 +-----------------------------------------+-----------------------------------------+
-| Water (D8)                                                                        |
+| Water (D12)                                                                       |
 +-----------------------------------------+-----------------------------------------+
 | Water (D12)                                                                       |
 +-----------------------------------------+-----------------------------------------+
-| Food (D8)                                                                         |
+| Food (D12)                                                                        |
 +-----------------------------------------+-----------------------------------------+
 | Stone Battleaxe                                                                   |
 +-----------------------------------------+-----------------------------------------+
@@ -87,7 +87,7 @@ Gear
 XP
 ----
 
-* Raw: 0
+* Raw: 4
 
 Bonus:
 
@@ -98,9 +98,9 @@ Melee:            1/20
 Crafting:         0/5
 Stealth:          0/10
 Sleight of Hand:  0/5
-Move:             0/15
+Move:             1/15
 Marksmanship:     0/5
-Scouting:         1/10
+Scouting:         2/10
 Lore:             0/5
 Survival:         0/10
 Insight:          0/5

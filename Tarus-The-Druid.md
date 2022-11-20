@@ -7,7 +7,7 @@ Tarus
 * Profession: Druid
 * Pride: I can sense unnatural phenomena before everyone else.
 * Dark Secret: I feel like I am more intelligent than everyone around me.
-* WP: 4
+* WP: 3
 
 Attributes & Skills
 ----
@@ -61,9 +61,9 @@ Gear
 
 ```
 +-----------------------------------------+-----------------------------------------+
-| Food Rations (D8)                                                                 |
+| Food Rations (D12)                                                                |
 +-----------------------------------------+-----------------------------------------+
-| Water Skin (D8)                                                                   |
+| Water Skin (D12)                                                                  |
 +-----------------------------------------+-----------------------------------------+
 | Water Skin (D12)                                                                  |
 +-----------------------------------------+-----------------------------------------+
@@ -83,7 +83,7 @@ Gear
 XP
 ----
 
-* Raw: 0
+* Raw: 5
 
 Bonus:
 
@@ -94,11 +94,11 @@ Melee:            0/5
 Crafting:         0/10
 Stealth:          0/10
 Sleight of Hand:  0/5
-Move:             0/5
-Marksmanship:     0/10
-Scouting:         0/5
+Move:             1/5
+Marksmanship:     1/10
+Scouting:         1/5
 Lore:             0/5
-Survival:         1/15
+Survival:         2/15
 Insight:          1/10
 Meditation:       0/5
 Manipulation:     0/5

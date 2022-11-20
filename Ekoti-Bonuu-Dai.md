@@ -7,7 +7,7 @@ Ekoti Bonuu-dai of the Bonuu Clan
 * Profession: Psionicist
 * Pride: I never reveal my emotions.
 * Dark Secret: I lost clan members in a cave-in and I was the only survivor.
-* WP: 1
+* WP: 2
 
 Attributes & Skills
 ----
@@ -52,11 +52,11 @@ Gear
 
 ```
 +-----------------------------------------+-----------------------------------------+
-| Water (D8)                                                                        |
+| Water (D12)                                                                       |
 +-----------------------------------------+-----------------------------------------+
 | Water (D12)                                                                       |
 +-----------------------------------------+-----------------------------------------+
-| Food (D8)                                                                         |
+| Food (D12)                                                                        |
 +-----------------------------------------+-----------------------------------------+
 | Bow                                                                               |
 +-----------------------------------------+-----------------------------------------+
@@ -70,7 +70,7 @@ Gear
 XP
 ----
 
-* Raw: 2
+* Raw: 6
 
 Bonus:
 
@@ -81,8 +81,8 @@ Melee:            0/10
 Crafting:         0/5
 Stealth:          0/10
 Sleight of Hand:  0/5
-Move:             0/10
-Marksmanship:     1/10
+Move:             1/10
+Marksmanship:     2/10
 Scouting:         0/10
 Lore:             1/10
 Survival:         0/10
