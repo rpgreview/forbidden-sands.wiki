@@ -44,7 +44,7 @@ Talents
 
 ### Psionic Talents
 
-* [Psychometabolism 1](psionics#the-discipline-of-psychometabolism-strength)
+* [Psychometabolism 2](psionics#the-discipline-of-psychometabolism-strength)
 * [Psychoportation 2](psionics#the-discipline-of-psychoportation-agility)
 * [Mentation 1](psionics#the-discipline-of-mentation-wits)
 * [Metapsionics 1](psionics#the-discipline-of-metapsionics-wits)
@@ -83,7 +83,7 @@ Gear
 XP
 ----
 
-* Raw: 6
+* Raw: 0
 
 Bonus:
 
