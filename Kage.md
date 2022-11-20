@@ -43,6 +43,7 @@ Talents
 
 * Fast Footwork 1
 * Lucky 1
+* Pack Rat 1
 * Sixth Sense 1
 
 
@@ -69,7 +70,7 @@ Gear
 XP
 ----
 
-* Raw: 5
+* Raw: 2
 
 Bonus:
 
