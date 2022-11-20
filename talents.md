@@ -13,16 +13,6 @@ In a world where metals are rare and few people become Smiths, it is no surprise
 2. Whenever you craft an item with a Gear Bonus, you may make it one point higher than normal, including up to +2 for a meditation focus. This takes twice as long, and your roll is modified by -2.
 3. Whenever you craft an item with a Gear Bonus, you may make it two points higher than normal, including up to +3 for a meditation focus. This takes four times as long, and your roll is modified by -4.
 
-
-### Resilient (per Attribute)
-
-This is four different Talents, one per Attribute.
-The Attribute can withstand more damage before you are Broken.
-
-1. The Attribute can withstand 1.5x more damage, rounding up. Eg if you have a Strength of 3, you can withstand 5 points of Strength damage before being knocked out.
-2. The Attribute can withstand twice as much damage.
-3. The Attribute can withstand three times as much damage.
-
 ### Extra Professions
 
 You can't normally learn Talents from a different Profession to the one you started with (see p40).
