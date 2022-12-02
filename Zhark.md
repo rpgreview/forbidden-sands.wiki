@@ -87,7 +87,7 @@ Gear
 XP
 ----
 
-* Raw: 4
+* Raw: 5
 
 Bonus:
 
