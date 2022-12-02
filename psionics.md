@@ -384,9 +384,55 @@ The Discipline of Dynakinesis (Agility)
 
 ### Telurgy
 
-Redirection of heat, light, sound and electricity.
-Change one form of energy into another, such as converting light into a sonic attack, or converting a shout into a ball of hot plasma.
-Refrigeration, starting fires, shocks and shielding from energy attacks (can't control movement of fire though, that would be telekinesis, to move the gases).
+This power allows you to manipulate and transform elemental energies such as heat, light, sound and electricity.
+The potential applications are diverse; some rules of thumb to keep in mind are that energy can't be created or destroyed, and your level of control is not as refined as telekinesis.
+On the other hand, compared to telekinesis, you are not restricted to controlling physical movement; you are distinguished by your control over electromagnetic and sonic energies, in addition to kinetics.
+
+#### Passive
+
+The passive version of this power allows you to reflexively deflect, scatter and dissipate energy from your person, armoring you against kinetic, elemental and sonic attacks.
+
+* Rank 1:
+  * You receive +1 Armor against energetic attacks, including typical melee attacks. You don't have such armor when it is unclear how your power could help you.
+  * If you have the Meditation talent, you can spend a Slow action to prepare for a named energetic action you plan to make on the following turn. Make an Insight roll. The number of successes provide a bonus to the named action.
+* Rank 2:
+  * As Rank 1, but you gain +2 Armor against relevant attacks.
+  * Whenever you take one or more points of Strength damage from an energetic attack, gain 1 WP.
+* Rank 3:
+  * As Rank 1 and 2, but you gain +3 Armor against relevant attacks.
+  * When using the Meditation talent to prepare for a named energetic action (as described at Rank 1), it only requires a Fast action.
+
+#### Active
+
+The active version of this power allows you to consciously manipulate and transform forces in your environment, not merely those centred on your person.
+This always requires access to an active power source somewhere in Short Range, such as heat from the sun incident on your location, flowing water, or an electrical storm directly overhead.
+
+If the power supply is especially energetic, such as the heat of the Crimson Sun on Athas at midday, the effect will be cast as though it had additional WP spent on it.
+This is similar to the Psychic Power talent on p62.
+If you have the Meditation talent, you may spend a Slow action before activating this effect to reduce such bonus WP.
+
+Due to the range of applications available for this power, the following rules are meant to be common examples rather than strict limitations.
+
+* Rank 1:
+  * Targeting one object or creature in Short range, the heat and light of the sun may be lensed to deal damage equal to the Power Level of the effect.
+  * If you have the Meditation talent, you can roll Insight with a bonus equal to the Power Level. The number of successes provides extra Armor against energetic effects to everyone within Arm's Length.
+  * Focusing on one incoming energetic attack which you have time to prepare for, you dump its energy into the surrounding environment, imposing a penalty on the attack equal to the Power Level.
+* Rank 2:
+  * As Rank 1, but upon activating this effect, it gains an additional Power Level.
+* Rank 3:
+  * As Rank 2, but upon activating this effect, every Power Level is doubled instead of only the first.
+
+#### Ritual
+
+The ritual version of this power allows creating large scale and long term effects.
+
+* Rank 1:
+  * At Power Level 1, you create some kind of energy effect that performs mild adjustments to the environment within Short range which lasts for a quarter day. Example: shield an area where you want to rest from the midday sun.
+  * Additional Power Levels could be used to make the effect more intense, but they can also be used to either increase the range by a level (eg Short to Long) or the duration by a Quarter Day.
+* Rank 2:
+  * As Rank 1, but upon activating this effect it gains an initial Power Level, and the unit of duration is a whole day.
+* Rank 3:
+  * As Rank 2, but all Power Levels are doubled instead of only the first, and the effect automatically covers everything up to Distant range (or less).
 
 
 ### Metavirtualization
