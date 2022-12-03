@@ -83,12 +83,12 @@ Might:            0/5
 Endurance:        0/5
 Melee:            0/5
 Crafting:         0/5
-Stealth:          1/20
+Stealth:          2/20
 Sleight of Hand:  0/20
 Move:             0/10
 Marksmanship:     0/5
-Scouting:         1/5
-Lore:             0/5
+Scouting:         2/5
+Lore:             1/5
 Survival:         0/5
 Insight:          0/5
 Meditation:       0/5
