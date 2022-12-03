@@ -842,5 +842,22 @@ Inflict Wits damage, basically a Fear attack.
 The Discipline of Biokinesis (Empathy)
 ----
 
-Similar to psychometabolism, but affects other creatures instead of self.
-Allows causing Agility damage, and inflicting Conditions and Disease.
+This power provides control over biological processes.
+Heal friends, influence animals, and create Cronenbergian monstrosities.
+
+### Pathogenesis
+
+Manipulate a target's immune system, making them more resistant or vulnerable to disease.
+Manipulate diseases themselves, making them more or less virulent.
+
+### Odyllics
+
+Either grant energy to or sap life force from an organism, healing or damaging its Agility or Strength scores, or inflicting or removing the Sleepy condition.
+
+### Mutagenics
+
+Mutate organisms in various ways, crippling them or granting new abilities (possibly at some cost to their overall integrity.)
+
+### Chemosignalling
+
+Control biochemical reactions in organisms; depending on the mental sophistication of the target, this could either provide direct control, or merely influence general behavior.
