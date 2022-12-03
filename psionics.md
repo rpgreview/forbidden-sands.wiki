@@ -766,17 +766,35 @@ The Discipline of Metapsionics (Wits)
 
 Detect use of psionics.
 
+Also see Sense Magic spell, this should be similar but for psionics.
+
+* Passive: You get a ping if someone uses active or ritual effects near you. More Power Levels in the effect makes a stronger ping.
+* Active: Gain insight into the psionic talents of others, even if they never use them in your presence.
+* Ritual:
+
 ### Counterpsionics
 
 Impede the use of psionics.
+
+* Passive: When you experience a psionic attack, you receive a passive buff to your defense.
+* Active: Cancel other active psionic effects that you can sense. Maybe drain WP?
+* Ritual: Cancel other ritual psionic effects that you can sense.
 
 ### Catalyst
 
 Augment the psionics of others.
 
+* Passive: When allies use active psionics in your vicinity, they get a passive buff of some kind.
+* Active: You can supply WP to fuel someone else's active psionic effects. Maybe drain WP?
+* Ritual: You can directly transfer WP to someone else.
+
 ### Psychotronics
 
 Identify, control and create psionic artifacts.
+
+* Passive: Detect if an object is an artifact and what it does.
+* Active: Perform hacks on existing psionic artifacts.
+* Ritual: Craft new psionic artifacts.
 
 
 The Discipline of Aurics (Empathy)
