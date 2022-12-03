@@ -54,3 +54,9 @@ Control plant growth and protect from defilement.
 
 Enchant items with magical power.
 (Or give this to Crafter?)
+
+
+The Templar's Talents
+----
+
+To do.
