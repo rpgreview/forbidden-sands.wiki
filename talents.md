@@ -27,6 +27,15 @@ You have learned a suite of breathing exercises, mantras, mudras and asanas, all
 2. You may spend a slow action to take a breath and prepare yourself for mental challenges. Roll Insight; for the rest of the encounter, the number of successes act as armor whenever you take Wits or Empathy damage. If you still take Wits or Empathy damage anyway, gain a Willpower Point (once per encounter).
 3. Every time you roll Insight, you may add a D8 Artifact Die to the roll.
 
+### Administration
+
+A knowledge of city-state laws, bureaucracies, accounting, management, and the mechanations of sorcerer-king courts.
+This skill is assumed to be transferrable to any city-state, although mild penalties may be appropriate while becoming acculturated to a new area.
+
+1. When you need to recall or use laws, bureaucratic systems, accounting methods and politics, you may make a Lore check.
+2. To do.
+3. To do.
+
 
 The Sorcerer's Talents
 ----
