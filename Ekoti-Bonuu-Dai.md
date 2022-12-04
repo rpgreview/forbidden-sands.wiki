@@ -37,10 +37,10 @@ Talents
 ### Psionic Talents
 
 * [Mineralurgy 1](psionics#the-discipline-of-mineralurgy-strength)
-* [Mentation 1](psionics#the-discipline-of-mentation-strength)
-* [Clairsentience 1](psionics#the-discipline-of-clairsentience-strength)
-* [Metapsionics 1](psionics#the-discipline-of-metapsionics-strength)
-* [Telepathy 1](psionics#the-discipline-of-telepathy-strength)
+* [Mentation 1](psionics#the-discipline-of-mentation-wits)
+* [Clairsentience 2](psionics#the-discipline-of-clairsentience-wits)
+* [Metapsionics 1](psionics#the-discipline-of-metapsionics-wits)
+* [Telepathy 1](psionics#the-discipline-of-telepathy-empathy)
 
 ### General Talents
 
