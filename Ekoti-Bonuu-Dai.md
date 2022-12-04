@@ -7,7 +7,7 @@ Ekoti Bonuu-dai of the Bonuu Clan
 * Profession: Psionicist
 * Pride: I never reveal my emotions.
 * Dark Secret: I lost clan members in a cave-in and I was the only survivor.
-* WP: 2
+* WP: 1
 
 Attributes & Skills
 ----
@@ -37,6 +37,8 @@ Talents
 ### Psionic Talents
 
 * [Mineralurgy 1](psionics#the-discipline-of-mineralurgy-strength)
+* [Psychoportation 1](psionics#the-discipline-of-psychoportation-agility)
+* [Dynakinesis 1](psionics#the-discipline-of-dynakinesis-agility)
 * [Mentation 1](psionics#the-discipline-of-mentation-wits)
 * [Clairsentience 2](psionics#the-discipline-of-clairsentience-wits)
 * [Metapsionics 1](psionics#the-discipline-of-metapsionics-wits)
@@ -44,8 +46,8 @@ Talents
 
 ### General Talents
 
-* Fast Shooter
-* Meditation
+* Fast Shooter 1
+* Meditation 1
 
 Gear
 ----
@@ -62,15 +64,18 @@ Gear
 +-----------------------------------------+-----------------------------------------+
 | Arrows (D10)                                                                      |
 +-----------------------------------------+-----------------------------------------+
-| Meditation Focus +1 (Crystal Ball)                                                |
+| Meditation Focus +1 (Crystal Ball)      | Steel Dagger                            |
 +-----------------------------------------+-----------------------------------------+
 ```
+
+* Tiny golden scales
+* Intel against House Inika, will provide a one-off +1 bonus to manipulating them
 
 
 XP
 ----
 
-* Raw: 7
+* Raw: 0
 
 Bonus:
 
@@ -83,7 +88,7 @@ Stealth:          0/10
 Sleight of Hand:  0/5
 Move:             1/10
 Marksmanship:     2/10
-Scouting:         0/10
+Scouting:         1/10
 Lore:             1/10
 Survival:         0/10
 Insight:          0/5

@@ -19,7 +19,7 @@ Attributes & Skills
 | Might:           0 | Stealth:         1 | Scouting:        0 | Manipulation:    0 |
 | Endurance:       0 | Sleight of Hand: 0 | Lore:            0 | Performance:     0 |
 | Melee:           0 | Move:            0 | Survival:        2 | Healing:         3 |
-| Crafting:        1 | Marksmanship:    1 | Insight:         1 | Animal Handling: 2 |
+| Crafting:        1 | Marksmanship:    2 | Insight:         1 | Animal Handling: 2 |
 +--------------------+--------------------+--------------------+--------------------+
 ```
 
@@ -78,7 +78,7 @@ Gear
 +-----------------------------------------+-----------------------------------------+
 | Staff                                                                             |
 +-----------------------------------------+-----------------------------------------+
-| Bone knife                                                                        |
+| Bone knife                              |                                         |
 +-----------------------------------------+-----------------------------------------+
 ```
 
@@ -86,7 +86,7 @@ Gear
 XP
 ----
 
-* Raw: 5
+* Raw: 1
 
 Bonus:
 
@@ -98,7 +98,7 @@ Crafting:         0/10
 Stealth:          0/10
 Sleight of Hand:  0/5
 Move:             1/5
-Marksmanship:     1/10
+Marksmanship:     0/15
 Scouting:         1/5
 Lore:             0/5
 Survival:         2/15
